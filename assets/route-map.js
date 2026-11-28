@@ -1,6 +1,7 @@
 "use strict";
 (() => {
   const SVG = 'http://www.w3.org/2000/svg';
+  const PATH_SCALE = 1e5;
   const project = ([lon, lat]) => [lon * Math.PI / 180, -Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360))];
   function element(name, attributes = {}) {
     const node = document.createElementNS(SVG, name);
@@ -18,16 +19,20 @@
     if (geometry.type === 'MultiPolygon') return geometry.coordinates.flat();
     return [];
   }
-  function pathData(coordinates) {
+  function pathData(coordinates, origin = [0, 0]) {
     const commands = [];
-    let previous;
+    let previousX, previousY;
     for (const point of coordinates) {
       const [x, y] = project(point);
-      const position = `${x.toFixed(9)},${y.toFixed(9)}`;
-      // Avoid zero-length SVG lines, including points made identical by rounding.
-      if (position === previous) continue;
-      commands.push(`${commands.length ? 'L' : 'M'}${position}`);
-      previous = position;
+      const sx = ((x - origin[0]) * PATH_SCALE).toFixed(4);
+      const sy = ((y - origin[1]) * PATH_SCALE).toFixed(4);
+      // Avoid zero-length SVG lines after both string serialization and float32 parsing.
+      const fx = Math.fround(Number(sx));
+      const fy = Math.fround(Number(sy));
+      if (fx === previousX && fy === previousY) continue;
+      commands.push(`${commands.length ? 'L' : 'M'}${sx},${sy}`);
+      previousX = fx;
+      previousY = fy;
     }
     return commands.join('');
   }
@@ -189,35 +194,6 @@
         const title = element('title');
         title.textContent = `${trip.title} · 沿途线路`;
         svg.append(title);
-        const geometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round'});
-        for (const feature of basemap.features) {
-          geometry.append(element('path', {
-            d: lines(feature.geometry).map(pathData).join(''),
-            class: feature.properties?.kind === 'provincial' ? 'map-provincial' : feature.properties?.kind === 'national' ? 'map-national' : 'map-administrative',
-            'vector-effect': 'non-scaling-stroke'
-          }));
-        }
-        for (const river of rivers.features) {
-          const path = element('path', {
-            d: lines(river.geometry).map(pathData).join(''), class: 'map-river', 'vector-effect': 'non-scaling-stroke'
-          });
-          const riverTitle = element('title');
-          riverTitle.textContent = river.properties.name;
-          path.append(riverTitle);
-          geometry.append(path);
-        }
-        geometry.append(element('path', {
-          d: route.segments.map(pathData).join(''), class: 'map-track', 'vector-effect': 'non-scaling-stroke'
-        }));
-        const focusPath = element('path', {
-          d: '', class: 'map-focus', 'vector-effect': 'non-scaling-stroke'
-        });
-        geometry.append(focusPath);
-        svg.append(geometry);
-        const isolated = route.segments.filter(segment => segment.length === 1).map(segment => ({
-          point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})
-        }));
-        for (const item of isolated) svg.append(item.node);
         const projectedSegments = route.segments.map(segment => segment.map(project));
         const timed = [];
         for (let segIndex = 0; segIndex < route.segments.length; segIndex++) {
@@ -241,17 +217,45 @@
           // Revisited stations share one marker; keep the full sequence for route direction.
           if (namedStations.has(station.name)) return [];
           namedStations.add(station.name);
-          const item = createStation(station, index, stationPoints[index], followTrack, projectedSegments);
-          svg.append(item.group);
-          return [item];
+          return [createStation(station, index, stationPoints[index], followTrack, projectedSegments)];
         });
-        const cursorNode = element('circle', {r: 5, class: 'map-cursor', visibility: 'hidden'});
-        svg.append(cursorNode);
-        container.replaceChildren(svg);
         const coordinates = track.concat(stationPoints, stations.flatMap(station => station.platform?.corners || []));
         const extent = coordinates.reduce((box, [x, y]) => [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)], [Infinity, Infinity, -Infinity, -Infinity]);
         const center = [(extent[0] + extent[2]) / 2, (extent[1] + extent[3]) / 2];
         const span = [Math.max(.0003, extent[2] - extent[0]), Math.max(.0003, extent[3] - extent[1])];
+        const geometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round'});
+        for (const feature of basemap.features) {
+          geometry.append(element('path', {
+            d: lines(feature.geometry).map(line => pathData(line, center)).join(''),
+            class: feature.properties?.kind === 'provincial' ? 'map-provincial' : feature.properties?.kind === 'national' ? 'map-national' : 'map-administrative',
+            'vector-effect': 'non-scaling-stroke'
+          }));
+        }
+        for (const river of rivers.features) {
+          const path = element('path', {
+            d: lines(river.geometry).map(line => pathData(line, center)).join(''), class: 'map-river', 'vector-effect': 'non-scaling-stroke'
+          });
+          const riverTitle = element('title');
+          riverTitle.textContent = river.properties.name;
+          path.append(riverTitle);
+          geometry.append(path);
+        }
+        geometry.append(element('path', {
+          d: route.segments.map(segment => pathData(segment, center)).join(''), class: 'map-track', 'vector-effect': 'non-scaling-stroke'
+        }));
+        const focusPath = element('path', {
+          d: '', class: 'map-focus', 'vector-effect': 'non-scaling-stroke'
+        });
+        geometry.append(focusPath);
+        svg.append(geometry);
+        const isolated = route.segments.filter(segment => segment.length === 1).map(segment => ({
+          point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})
+        }));
+        for (const item of isolated) svg.append(item.node);
+        for (const item of stations) svg.append(item.group);
+        const cursorNode = element('circle', {r: 5, class: 'map-cursor', visibility: 'hidden'});
+        svg.append(cursorNode);
+        container.replaceChildren(svg);
         let width, height, fitScale, labelScale, zoom = 1, offset = [0, 0], frame, cursorPoint = null;
         function screen(point) {
           const scale = fitScale * zoom;
@@ -305,18 +309,19 @@
               if (Number.isFinite(t) && t >= start && t <= end) {
                 run.push(point);
               } else {
-                if (run.length >= 2) parts.push(pathData(run));
+                if (run.length >= 2) parts.push(pathData(run, center));
                 run = [];
               }
             }
-            if (run.length >= 2) parts.push(pathData(run));
+            if (run.length >= 2) parts.push(pathData(run, center));
           }
           focusPath.setAttribute('d', parts.join(''));
           svg.setAttribute('class', [conventional ? 'rail-conventional' : '', 'has-focus'].join(' ').trim());
         }
         function render() {
           const scale = fitScale * zoom;
-          geometry.setAttribute('transform', `matrix(${scale} 0 0 ${scale} ${width / 2 + offset[0] - center[0] * scale} ${height / 2 + offset[1] - center[1] * scale})`);
+          const pathScale = scale / PATH_SCALE;
+          geometry.setAttribute('transform', `matrix(${pathScale} 0 0 ${pathScale} ${width / 2 + offset[0]} ${height / 2 + offset[1]})`);
           for (const station of stations) {
             renderStationSymbol(station, screen, scale);
             if (followTrack && scale !== labelScale) {
@@ -471,7 +476,7 @@
         message.hidden = true;
         new ResizeObserver(resize).observe(container);
         resize();
-        return {route, basemap, rivers, setCursor, setFocus, getState: () => ({zoom, offset: [...offset], stations: stations.length, segments: route.segments.length, width, height})};
+        return {route, basemap, rivers, setCursor, setFocus, getState: () => ({zoom, offset: [...offset], stations: stations.length, segments: route.segments.length, width, height, pathScale: PATH_SCALE})};
       } catch (error) {
         message.hidden = false;
         message.textContent = error.message;

@@ -150,7 +150,7 @@ function footprintFrame(footprint) {
   const origin = project(center);
   const sourceRelativeCenter = [0, 1].map(axis => sourcePoints.reduce((sum, point) => sum + point[axis], 0) / sourcePoints.length - origin[axis]);
   const geometry = env.root.children[0].children.find(node => node.getAttribute('fill') === 'none');
-  const mapScale = () => numbers(geometry.getAttribute('transform'))[0];
+  const mapScale = () => numbers(geometry.getAttribute('transform'))[0] * env.instance.getState().pathScale;
   const assertRatio = (size, phase) => assert.ok(Math.abs(size[0] / size[1] - sourceRatio) < 1e-5, `${phase}: displayed rectangle retains the source aspect ratio`);
   const assertPosition = phase => {
     const points = vertices(polygon);
