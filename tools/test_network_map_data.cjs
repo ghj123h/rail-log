@@ -124,9 +124,11 @@ nodes.get('network-map-section').open = true;
 mapBrowser.window.RailNetworkMap.init(records);
 assert.deepEqual(mountedRecords.map(record => record.id), overviewRecords.map(record => record.id));
 assert.equal(mountedRecords.some(record => record.train === 'S206'), false);
+assert.equal(mapBrowser.window.RailNetworkMap.showStations, false);
 assert.equal(nodes.get('network-map-summary').textContent, `${overviewRecords.length} 条记录`);
 mapBrowser.window.RailNetworkMap.init(records, {includeIntermediateStations: true});
 assert.equal(mountedRecords.length, records.length, 'collection selection remains intact');
+assert.equal(mapBrowser.window.RailNetworkMap.showStations, true);
 const sumRoutePoints = items => items.reduce((sum, item) => sum + item.segments.reduce((n, segment) => n + segment.length, 0), 0);
 for (const item of routes) {
   assert.deepEqual(item.stations.map(station => station.name), catalog.routes[item.id], `${item.id}: use the complete along-line catalog`);

@@ -177,6 +177,7 @@
       const message = document.getElementById('map-message');
       const overviewLabels = options.labelPlacement === 'auto';
       const followTrack = !overviewLabels;
+      const showStations = options.showStations !== false;
       const buttons = ['map-zoom-in', 'map-zoom-out', 'map-reset'].map(id => document.getElementById(id));
       buttons.forEach(button => { button.disabled = true; });
       try {
@@ -185,12 +186,13 @@
           window.ROUTE_BASEMAP || readJson('assets/maps/china-prefectures.geojson', '底图文件未能载入。'),
           window.ROUTE_RIVERS || readJson('assets/maps/major-rivers.geojson?v=2', '水系数据未能载入。')
         ]);
-        if (route.id !== trip.id || route.coordinateSystem !== 'WGS84' || !route.stations.length || !route.segments.length) {
+        if (route.id !== trip.id || route.coordinateSystem !== 'WGS84' || (showStations && !route.stations.length) || !route.segments.length) {
           throw new Error('线路文件与本条记录对不上。');
         }
         const stationCount = new Set(route.stations.map(station => station.name)).size;
         const conventional = trip.railType === 'conventional';
-        const svg = element('svg', {role: 'img', class: conventional ? 'rail-conventional' : '', 'aria-label': options.accessibleLabel || `${trip.origin ? `${trip.origin}至` : ''}${trip.destination}的 GNSS 实测线路图，包含 ${stationCount} 座车站。${conventional ? '薄荷绿' : '琥珀色'}线为 GNSS 实测轨迹，蓝色线为黄河与长江。`});
+        const defaultLabel = `${trip.origin ? `${trip.origin}至` : ''}${trip.destination}的 GNSS 实测线路图${showStations ? `，包含 ${stationCount} 座车站` : ''}。${conventional ? '薄荷绿' : '琥珀色'}线为 GNSS 实测轨迹，蓝色线为黄河与长江。`;
+        const svg = element('svg', {role: 'img', class: conventional ? 'rail-conventional' : '', 'aria-label': options.accessibleLabel || defaultLabel});
         const title = element('title');
         title.textContent = `${trip.title} · 沿途线路`;
         svg.append(title);
@@ -208,17 +210,17 @@
         }
         timed.sort((a, b) => a.t - b.t);
         const track = projectedSegments.flat();
-        const stationPoints = route.stations.map(station => project([station.lon, station.lat]));
-        const journey = [stationPoints.at(-1)[0] - stationPoints[0][0], stationPoints.at(-1)[1] - stationPoints[0][1]];
+        const stationPoints = showStations ? route.stations.map(station => project([station.lon, station.lat])) : [];
+        const journey = stationPoints.length ? [stationPoints.at(-1)[0] - stationPoints[0][0], stationPoints.at(-1)[1] - stationPoints[0][1]] : [1, 0];
         // Pick one travel side for the whole route, rather than flipping individual normals.
         const side = journey[1] > 0 || (journey[1] === 0 && journey[0] > 0) ? -1 : 1;
         const namedStations = new Set();
-        const stations = route.stations.flatMap((station, index) => {
+        const stations = showStations ? route.stations.flatMap((station, index) => {
           // Revisited stations share one marker; keep the full sequence for route direction.
           if (namedStations.has(station.name)) return [];
           namedStations.add(station.name);
           return [createStation(station, index, stationPoints[index], followTrack, projectedSegments)];
-        });
+        }) : [];
         const coordinates = track.concat(stationPoints, stations.flatMap(station => station.platform?.corners || []));
         const extent = coordinates.reduce((box, [x, y]) => [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)], [Infinity, Infinity, -Infinity, -Infinity]);
         const center = [(extent[0] + extent[2]) / 2, (extent[1] + extent[3]) / 2];
@@ -332,7 +334,7 @@
               station.label.setAttribute('y', dy - station.bounds.y - station.bounds.height / 2);
             }
           }
-          if (overviewLabels) placeOverviewLabels(stations, screen, width, height);
+          if (overviewLabels && stations.length) placeOverviewLabels(stations, screen, width, height);
           labelScale = scale;
           for (const item of isolated) {
             const [x, y] = screen(item.point);

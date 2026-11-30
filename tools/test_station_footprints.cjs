@@ -216,6 +216,11 @@ function footprintFrame(footprint) {
   const overview = await mount(network, {labelPlacement: 'auto'});
   assert.equal(classed(overview.root, 'map-station-platform').length, 1);
   assert.equal(classed(overview.root, 'map-station-point').length, 1);
+  const hiddenStations = await mount(network, {labelPlacement: 'auto', showStations: false});
+  assert.equal(classed(hiddenStations.root, 'map-station').length, 0);
+  assert.equal(classed(hiddenStations.root, 'map-station-platform').length, 0);
+  assert.equal(classed(hiddenStations.root, 'map-station-point').length, 0);
+  assert.equal(hiddenStations.instance.getState().stations, 0);
 
   const recordsRoot = path.join(__dirname, '../records');
   const routes = fs.readdirSync(recordsRoot).filter(name => name.endsWith('.route.json')).map(name => JSON.parse(fs.readFileSync(path.join(recordsRoot, name), 'utf8')));
