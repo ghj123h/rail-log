@@ -118,7 +118,7 @@
     }
 
     const speedMax = Math.max(50, Math.ceil(samples.reduce((max, s) => Math.max(max, s.v + s.a), 0) / 50) * 50);
-    const thresholds = [200, 250, 300, 340].filter(thr => thr < speedMax);
+    const thresholds = RL.TIERS.slice(1).map(tier => tier.min).filter(thr => thr < speedMax);
     const coarse = typeof window.matchMedia === 'function' && window.matchMedia('(pointer: coarse)').matches;
 
     function nearestSample(t) {
@@ -180,13 +180,12 @@
         show: false,
         seriesIndex: 2,
         dimension: 1,
-        pieces: [
-          {lt: 200, color: RL.TIERS[0].color},
-          {gte: 200, lt: 250, color: RL.TIERS[1].color},
-          {gte: 250, lt: 300, color: RL.TIERS[2].color},
-          {gte: 300, lt: 340, color: RL.TIERS[3].color},
-          {gte: 340, color: RL.TIERS[4].color}
-        ]
+        pieces: RL.TIERS.map((tier, idx) => {
+          const piece = {color: tier.color};
+          if (idx > 0) piece.gte = tier.min;
+          if (Number.isFinite(tier.max)) piece.lt = tier.max;
+          return piece;
+        })
       },
       dataZoom: [
         {

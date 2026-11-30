@@ -1,11 +1,11 @@
 "use strict";
 (() => {
   const TIERS = [
-    {min: 0, max: 200, label: '< 200', color: '#7c8db5'},
-    {min: 200, max: 250, label: '200–250', color: '#3fc1c9'},
-    {min: 250, max: 300, label: '250–300', color: '#9be564'},
-    {min: 300, max: 340, label: '300–340', color: '#ffd166'},
-    {min: 340, max: Infinity, label: '≥ 340', color: '#ff5c8a'}
+    {min: 0, max: 185, label: '< 185', color: '#7c8db5'},
+    {min: 185, max: 235, label: '185–235', color: '#3fc1c9'},
+    {min: 235, max: 285, label: '235–285', color: '#9be564'},
+    {min: 285, max: 335, label: '285–335', color: '#ffd166'},
+    {min: 335, max: Infinity, label: '≥ 335', color: '#ff5c8a'}
   ];
 
   const dateFmt = new Intl.DateTimeFormat('sv-SE', {
