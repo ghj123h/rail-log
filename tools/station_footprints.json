@@ -1,7 +1,7 @@
 {
   "version": 2,
   "coordinateSystem": "WGS84",
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-02",
   "license": {
     "attribution": "© OpenStreetMap contributors",
     "license": "ODbL-1.0",
@@ -56427,6 +56427,1575 @@
         "platformWidthM": 12.0,
         "trackToPlatformEdgeClearanceM": 2.0
       }
+    },
+    "凌海南": {
+      "center": [
+        121.3707469369,
+        41.1507809125
+      ],
+      "corners": [
+        [
+          121.3695388775,
+          41.1489182204
+        ],
+        [
+          121.372877913,
+          41.1520882035
+        ],
+        [
+          121.3719549937,
+          41.1526436062
+        ],
+        [
+          121.3686159581,
+          41.1494736231
+        ]
+      ],
+      "lengthM": 450.0,
+      "widthM": 99.028,
+      "platformCorners": [
+        [
+          121.3694829601,
+          41.1489518709
+        ],
+        [
+          121.3728219956,
+          41.152121854
+        ],
+        [
+          121.3720109137,
+          41.1526099541
+        ],
+        [
+          121.3686718782,
+          41.149439971
+        ]
+      ],
+      "platformLengthM": 450.0,
+      "platformWidthM": 87.028,
+      "arrivalTracks": [
+        {
+          "wayId": 1167978733,
+          "coordinates": [
+            [
+              121.3688023532,
+              41.1493614526
+            ],
+            [
+              121.3721469383,
+              41.152528096
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "160",
+            "maxspeed:designed": "350",
+            "name": "朝凌高速线",
+            "name:en": "Chaoyang–Linghai High-Speed Railway",
+            "name:zh": "朝凌高速线",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:traffic_mode": "passenger",
+            "ref": "3097",
+            "start_date": "2021-08-03",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1167978734,
+          "coordinates": [
+            [
+              121.3726859097,
+              41.152203749
+            ],
+            [
+              121.3693524824,
+              41.1490303909
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "160",
+            "maxspeed:designed": "350",
+            "name": "朝凌高速线",
+            "name:en": "Chaoyang–Linghai High-Speed Railway",
+            "name:zh": "朝凌高速线",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:traffic_mode": "passenger",
+            "ref": "3097",
+            "start_date": "2021-08-03",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1167978736,
+          "coordinates": [
+            [
+              121.3693032655,
+              41.1490600091
+            ],
+            [
+              121.3726356289,
+              41.1522340074
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1167978737,
+          "coordinates": [
+            [
+              121.3721977857,
+              41.1524974966
+            ],
+            [
+              121.3688667936,
+              41.1493226731
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1167978739,
+          "coordinates": [
+            [
+              121.3691541267,
+              41.1491497592
+            ],
+            [
+              121.372496474,
+              41.1523177493
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1167978740,
+          "coordinates": [
+            [
+              121.3723521281,
+              41.1524046151
+            ],
+            [
+              121.3690193232,
+              41.1492308825
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "凌海南",
+        "available": true,
+        "center": [
+          121.3707469369,
+          41.1507809125
+        ],
+        "platformCorners": [
+          [
+            121.3694829601,
+            41.1489518709
+          ],
+          [
+            121.3728219956,
+            41.152121854
+          ],
+          [
+            121.3720109137,
+            41.1526099541
+          ],
+          [
+            121.3686718782,
+            41.149439971
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.6228648546809359,
+          0.7823294528542925
+        ],
+        "cross_unit_east_north": [
+          -0.7823294528542925,
+          0.6228648546809359
+        ],
+        "axis_bearing_degrees": 38.525644,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.0,
+          225.0
+        ],
+        "platform_lateral_extent_m": [
+          -43.5141,
+          43.5141
+        ],
+        "lateral_extent_m": [
+          -29.514,
+          29.5143
+        ],
+        "rail_ids": [
+          1167978733,
+          1167978734,
+          1167978736,
+          1167978737,
+          1167978739,
+          1167978740
+        ],
+        "selection_basis": "Verified passenger arrival/departure tracks clipped to fixed 450m longitudinal interval.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 8156943652,
+          "accepted_platform_count": 0,
+          "national_rail_candidate_count": 16,
+          "valid_loop_count": 4,
+          "selected_way_count": 6,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 80587288,
+              "reason": "Non-platform through main or yard/spur/crossover track excluded from stopping-track clearance.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "old_name": "秦沈客运专线",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 907632297,
+              "reason": "Non-platform through main or yard/spur/crossover track excluded from stopping-track clearance.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "old_name": "秦沈客运专线",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "source": "yahoo imagery",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": true,
+      "quality": "low_confidence_station_node_projection_fallback",
+      "centerMethod": "OSM railway=station node projected onto nearby national-rail axis; arrival/departure track midpoint spread (124.7m) exceeds 100m; authorized 450m default length and 12m+2m outer-track lateral margin applied. Lower-confidence longitudinal fallback. No GNSS used.",
+      "osmPlatforms": [],
+      "railWayIds": [
+        1167978733,
+        1167978734,
+        1167978736,
+        1167978737,
+        1167978739,
+        1167978740
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.358610,41.138863,121.382610,41.162864",
+        "https://www.openstreetmap.org/node/8156943652",
+        "https://www.openstreetmap.org/way/1167978733",
+        "https://www.openstreetmap.org/way/1167978734",
+        "https://www.openstreetmap.org/way/1167978736",
+        "https://www.openstreetmap.org/way/1167978737",
+        "https://www.openstreetmap.org/way/1167978739",
+        "https://www.openstreetmap.org/way/1167978740"
+      ],
+      "notes": [
+        "2026-12-02 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "No mapped OSM platform polygons; 6 parallel platform-facing passenger tracks (4 unnamed two-ended arrival/departure loops way/1167978736, 1167978739, 1167978740, 1167978737 plus flanking 朝凌高速线 outer tracks way/1167978734, 1167978733) flank the central 京哈线 through mains (way/907632297, 80587288). Loop midpoint spread (124.7m) exceeds 100m; station node projected onto main axis with authorized 450m default longitudinal interval.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-02",
+      "defaultsUsed": {
+        "platformLengthM": 450.0,
+        "platformWidthM": 12.0,
+        "trackToPlatformEdgeClearanceM": 2.0
+      }
+    },
+    "盘锦北": {
+      "center": [
+        121.80232415,
+        41.3331971
+      ],
+      "corners": [
+        [
+          121.7995686583,
+          41.3318321282
+        ],
+        [
+          121.8053785035,
+          41.3341334251
+        ],
+        [
+          121.8050746188,
+          41.3345692759
+        ],
+        [
+          121.7992647737,
+          41.332267979
+        ]
+      ],
+      "lengthM": 549.41,
+      "widthM": 54.683,
+      "platformCorners": [
+        [
+          121.7995065332,
+          41.3319212321
+        ],
+        [
+          121.8053163783,
+          41.334222529
+        ],
+        [
+          121.8051417668,
+          41.3344729679
+        ],
+        [
+          121.7993319217,
+          41.332171671
+        ]
+      ],
+      "platformLengthM": 549.41,
+      "platformWidthM": 31.421,
+      "arrivalTracks": [
+        {
+          "wayId": 92441422,
+          "coordinates": [
+            [
+              121.799457514,
+              41.3319915385
+            ],
+            [
+              121.8052658382,
+              41.3342950168
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:traffic_mode": "passenger",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 448262431,
+          "coordinates": [
+            [
+              121.8051886898,
+              41.334405668
+            ],
+            [
+              121.799375918,
+              41.3321085687
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "no",
+            "maxspeed": "80",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:traffic_mode": "passenger",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "盘锦北",
+        "available": true,
+        "center": [
+          121.80232415,
+          41.3331971
+        ],
+        "platformCorners": [
+          [
+            121.7995065332,
+            41.3319212321
+          ],
+          [
+            121.8053163783,
+            41.334222529
+          ],
+          [
+            121.8051417668,
+            41.3344729679
+          ],
+          [
+            121.7993319217,
+            41.332171671
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.8852082755995238,
+          0.4651949148584038
+        ],
+        "cross_unit_east_north": [
+          -0.4651949148584038,
+          0.8852082755995238
+        ],
+        "axis_bearing_degrees": 62.277163,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -274.7051,
+          274.7051
+        ],
+        "platform_lateral_extent_m": [
+          -15.7103,
+          15.7103
+        ],
+        "lateral_extent_m": [
+          -6.8895,
+          7.7934
+        ],
+        "rail_ids": [
+          92441422,
+          448262431
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 11630746913,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 13,
+          "valid_loop_count": 2,
+          "selected_way_count": 2,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 102953073,
+              "reason": "Non-platform central through main with no direct passenger platform face.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "old_name": "秦沈客运专线",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "source": "bing",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 448262428,
+              "reason": "Non-platform central through main with no direct passenger platform face.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "old_name": "秦沈客运专线",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/1251205692",
+        "way/1251205693"
+      ],
+      "railWayIds": [
+        92441422,
+        448262431
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.790583,41.321249,121.814583,41.345249",
+        "https://www.openstreetmap.org/node/11630746913",
+        "https://www.openstreetmap.org/way/1251205692",
+        "https://www.openstreetmap.org/way/1251205693",
+        "https://www.openstreetmap.org/way/92441422",
+        "https://www.openstreetmap.org/way/448262431"
+      ],
+      "notes": [
+        "2026-12-02 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail platform polygons (way/1251205692 ref=2, way/1251205693 ref=1) and both direct platform-facing arrival/departure tracks (way/92441422, way/448262431); central non-platform 京哈线 through mains (way/448262428, way/102953073) and yard/crossover tracks excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-02"
+    },
+    "辽中": {
+      "center": [
+        122.765207996,
+        41.5575594686
+      ],
+      "corners": [
+        [
+          122.7624418977,
+          41.556197411
+        ],
+        [
+          122.7681766562,
+          41.5586548383
+        ],
+        [
+          122.7679740943,
+          41.5589215262
+        ],
+        [
+          122.7622393358,
+          41.5564640989
+        ]
+      ],
+      "lengthM": 550.786,
+      "widthM": 34.101,
+      "platformCorners": [
+        [
+          122.7624418977,
+          41.556197411
+        ],
+        [
+          122.7681766562,
+          41.5586548383
+        ],
+        [
+          122.7679740943,
+          41.5589215262
+        ],
+        [
+          122.7622393358,
+          41.5564640989
+        ]
+      ],
+      "platformLengthM": 550.786,
+      "platformWidthM": 34.101,
+      "arrivalTracks": [],
+      "arrivalTrackSelection": {
+        "name": "辽中",
+        "available": false,
+        "center": [
+          122.765207996,
+          41.5575594686
+        ],
+        "platformCorners": [
+          [
+            122.7624418977,
+            41.556197411
+          ],
+          [
+            122.7681766562,
+            41.5586548383
+          ],
+          [
+            122.7679740943,
+            41.5589215262
+          ],
+          [
+            122.7622393358,
+            41.5564640989
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.8685882373072027,
+          0.4955345336215899
+        ],
+        "cross_unit_east_north": [
+          -0.4955345336215899,
+          0.8685882373072027
+        ],
+        "axis_bearing_degrees": 60.294996,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -275.3929,
+          275.3929
+        ],
+        "platform_lateral_extent_m": [
+          -17.0504,
+          17.0504
+        ],
+        "lateral_extent_m": null,
+        "rail_ids": [],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": "Cached OSM geometry has no mapped arrival/departure siding tracks beside the two platforms; retain exact platform envelope without automatic 20m expansion.",
+        "evidence": {
+          "station_node_id": 8431451878,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 2,
+          "valid_loop_count": 0,
+          "selected_way_count": 0,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 161155505,
+              "reason": "Non-platform central through main with no direct passenger platform face.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "old_name": "秦沈客运专线",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 907281542,
+              "reason": "Non-platform central through main with no direct passenger platform face.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "250",
+                "name": "京哈线",
+                "name:de": "Jingha Bahn",
+                "name:en": "Jingha Line",
+                "name:zh": "京哈线",
+                "name:zh-Hans": "京哈线",
+                "name:zh-Hant": "京哈線",
+                "railway": "rail",
+                "railway:traffic_mode": "passenger",
+                "ref": "0007",
+                "start_date": "2003-10-12",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/1190277561",
+        "way/1190277562"
+      ],
+      "railWayIds": [],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.753555,41.545434,122.777555,41.569434",
+        "https://www.openstreetmap.org/node/8431451878",
+        "https://www.openstreetmap.org/way/1190277561",
+        "https://www.openstreetmap.org/way/1190277562"
+      ],
+      "notes": [
+        "2026-12-02 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail platform polygons (way/1190277561, way/1190277562). Only the two central non-platform 京哈线 through mains (way/907281542, way/161155505) are mapped in OSM without adjacent arrival/departure sidings; per rule, original platform envelope is preserved without automatic 20m lateral expansion.",
+        "No mapped arrival/departure tracks available; exact mapped platform envelope retained without automatic 20m expansion and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-02"
+    },
+    "沈阳北": {
+      "center": [
+        123.4294958939,
+        41.8172369792
+      ],
+      "corners": [
+        [
+          123.4275214795,
+          41.8156111043
+        ],
+        [
+          123.4324299687,
+          41.8173234391
+        ],
+        [
+          123.4314703074,
+          41.8188628556
+        ],
+        [
+          123.4265618182,
+          41.8171505208
+        ]
+      ],
+      "lengthM": 450.0,
+      "widthM": 188.661,
+      "platformCorners": [
+        [
+          123.4274909596,
+          41.815660062
+        ],
+        [
+          123.4323994488,
+          41.8173723968
+        ],
+        [
+          123.4315008282,
+          41.8188138964
+        ],
+        [
+          123.426592339,
+          41.8171015616
+        ]
+      ],
+      "platformLengthM": 450.0,
+      "platformWidthM": 176.661,
+      "arrivalTracks": [
+        {
+          "wayId": 1364948087,
+          "coordinates": [
+            [
+              123.4322513363,
+              41.8176099877
+            ],
+            [
+              123.4319098,
+              41.8174789
+            ],
+            [
+              123.4314943,
+              41.8173264
+            ],
+            [
+              123.4298107,
+              41.8167297
+            ],
+            [
+              123.4297317,
+              41.8167017
+            ],
+            [
+              123.4286374,
+              41.8163138
+            ],
+            [
+              123.4281605,
+              41.816155
+            ],
+            [
+              123.427502,
+              41.8159454
+            ],
+            [
+              123.4273420234,
+              41.8158989743
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "100",
+            "maxspeed:designed": "350",
+            "name": "京哈高速线",
+            "old_name": "哈大高铁",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:track_ref": "III",
+            "railway:traffic_mode": "passenger",
+            "ref": "3007",
+            "source": "bing",
+            "start_date": "2012-12-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948089,
+          "coordinates": [
+            [
+              123.4271201368,
+              41.8162549081
+            ],
+            [
+              123.4295206,
+              41.8170984
+            ],
+            [
+              123.4295703,
+              41.8171159
+            ],
+            [
+              123.4320222499,
+              41.8179774709
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "layer": "1",
+            "maxspeed": "200",
+            "maxspeed:designed": "350",
+            "name": "京哈高速线",
+            "old_name": "哈大高铁",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:track_ref": "VII",
+            "railway:traffic_mode": "passenger",
+            "ref": "3007",
+            "source": "bing",
+            "start_date": "2012-12-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948091,
+          "coordinates": [
+            [
+              123.4318403222,
+              41.8182693056
+            ],
+            [
+              123.4316801,
+              41.8182183
+            ],
+            [
+              123.4313699,
+              41.8181124
+            ],
+            [
+              123.4293853,
+              41.8174132
+            ],
+            [
+              123.429338,
+              41.8173965
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "80",
+            "name": "京哈线",
+            "name:de": "Jingha Bahn",
+            "name:en": "Jingha Line",
+            "name:zh": "京哈线",
+            "name:zh-Hans": "京哈线",
+            "name:zh-Hant": "京哈線",
+            "railway": "rail",
+            "railway:track_ref": "X",
+            "railway:traffic_mode": "passenger",
+            "ref": "0007",
+            "start_date": "2003-10-12",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948093,
+          "coordinates": [
+            [
+              123.4317373539,
+              41.8184344796
+            ],
+            [
+              123.4314199,
+              41.8183351
+            ],
+            [
+              123.4311888,
+              41.8182567
+            ],
+            [
+              123.4268278596,
+              41.8167237571
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "12",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948095,
+          "coordinates": [
+            [
+              123.429177,
+              41.8176606
+            ],
+            [
+              123.4292217,
+              41.8176762
+            ],
+            [
+              123.4312414,
+              41.8183828
+            ],
+            [
+              123.4316367,
+              41.8185135
+            ],
+            [
+              123.4316800289,
+              41.8185264361
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "80",
+            "name": "京哈线",
+            "name:de": "Jingha Bahn",
+            "name:en": "Jingha Line",
+            "name:zh": "京哈线",
+            "name:zh-Hans": "京哈线",
+            "name:zh-Hant": "京哈線",
+            "railway": "rail",
+            "railway:track_ref": "XIV",
+            "railway:traffic_mode": "passenger",
+            "ref": "0007",
+            "start_date": "2003-10-12",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948097,
+          "coordinates": [
+            [
+              123.4322846335,
+              41.817556575
+            ],
+            [
+              123.4319939,
+              41.8174494
+            ],
+            [
+              123.429839,
+              41.8166842
+            ],
+            [
+              123.4297628,
+              41.8166571
+            ],
+            [
+              123.4285406,
+              41.8162231
+            ],
+            [
+              123.4276214,
+              41.8159227
+            ],
+            [
+              123.4273724904,
+              41.8158501014
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "alt_name:zh-Hant": "哈大高鐵",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "full_name": "沈大高速铁路",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "100",
+            "maxspeed:designed": "350",
+            "name": "沈大高速线",
+            "name:en": "Harbin–Dalian High-speed Railway",
+            "name:ja": "哈大旅客専用線",
+            "name:zh": "沈大高速线",
+            "name:zh-Hans": "沈大高速线",
+            "name:zh-Hant": "沈大高速線",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:track_ref": "II",
+            "railway:traffic_mode": "passenger",
+            "ref": "3019",
+            "start_date": "2012-12-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948101,
+          "coordinates": [
+            [
+              123.4270427991,
+              41.8163789673
+            ],
+            [
+              123.4294428,
+              41.8172232
+            ],
+            [
+              123.4294927,
+              41.8172407
+            ],
+            [
+              123.4319440278,
+              41.818102949
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "alt_name:zh-Hant": "哈大高鐵",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "full_name": "沈大高速铁路",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "100",
+            "maxspeed:designed": "350",
+            "name": "沈大高速线",
+            "name:en": "Harbin–Dalian High-speed Railway",
+            "name:ja": "哈大旅客専用線",
+            "name:zh": "沈大高速线",
+            "name:zh-Hans": "沈大高速线",
+            "name:zh-Hant": "沈大高速線",
+            "railway": "rail",
+            "railway:ctcs": "3",
+            "railway:track_ref": "VIII",
+            "railway:traffic_mode": "passenger",
+            "ref": "3019",
+            "start_date": "2012-12-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1364948105,
+          "coordinates": [
+            [
+              123.4318072599,
+              41.8183223418
+            ],
+            [
+              123.43169,
+              41.8182837
+            ],
+            [
+              123.4269030824,
+              41.8166030904
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "11",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948182,
+          "coordinates": [
+            [
+              123.4320674479,
+              41.8179049678
+            ],
+            [
+              123.4271659719,
+              41.8161813828
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "6",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948186,
+          "coordinates": [
+            [
+              123.4274051111,
+              41.8157977738
+            ],
+            [
+              123.4276671,
+              41.8158715
+            ],
+            [
+              123.4281275,
+              41.8160212
+            ],
+            [
+              123.4323209238,
+              41.8174983608
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "maxspeed": "20",
+            "railway": "rail",
+            "railway:track_ref": "1",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948187,
+          "coordinates": [
+            [
+              123.4272635139,
+              41.8160249133
+            ],
+            [
+              123.4275046,
+              41.8160965
+            ],
+            [
+              123.4277253,
+              41.8161641
+            ],
+            [
+              123.4279716,
+              41.816245
+            ],
+            [
+              123.4321757982,
+              41.8177311602
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "maxspeed": "100",
+            "railway": "rail",
+            "railway:track_ref": "4",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948188,
+          "coordinates": [
+            [
+              123.4267968033,
+              41.8167735752
+            ],
+            [
+              123.4311899,
+              41.8183168
+            ],
+            [
+              123.4313846,
+              41.818382
+            ],
+            [
+              123.4315937,
+              41.818451
+            ],
+            [
+              123.4317058613,
+              41.8184849977
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "13",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948190,
+          "coordinates": [
+            [
+              123.4321433343,
+              41.8177832364
+            ],
+            [
+              123.4281984,
+              41.8164034
+            ],
+            [
+              123.4275748,
+              41.8161972
+            ],
+            [
+              123.4272230939,
+              41.816089752
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "5",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948191,
+          "coordinates": [
+            [
+              123.4316206369,
+              41.8186217084
+            ],
+            [
+              123.431507,
+              41.8185847
+            ],
+            [
+              123.4270748,
+              41.8170505
+            ],
+            [
+              123.4267803,
+              41.8169421
+            ],
+            [
+              123.4267091585,
+              41.8169141685
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "15",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948192,
+          "coordinates": [
+            [
+              123.4319120446,
+              41.8181542539
+            ],
+            [
+              123.4270110497,
+              41.8164298974
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "9",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1364948195,
+          "coordinates": [
+            [
+              123.4315766316,
+              41.8186922983
+            ],
+            [
+              123.4313202,
+              41.8186093
+            ],
+            [
+              123.4273718,
+              41.8172344
+            ],
+            [
+              123.427034,
+              41.8171096
+            ],
+            [
+              123.4267047,
+              41.8169772
+            ],
+            [
+              123.4266772506,
+              41.8169653527
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "railway:track_ref": "16",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1571935741,
+          "coordinates": [
+            [
+              123.429338,
+              41.8173965
+            ],
+            [
+              123.4269360664,
+              41.81655018
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "80",
+            "name": "京哈线",
+            "name:de": "Jingha Bahn",
+            "name:en": "Jingha Line",
+            "name:zh": "京哈线",
+            "name:zh-Hans": "京哈线",
+            "name:zh-Hant": "京哈線",
+            "railway": "rail",
+            "railway:track_ref": "X",
+            "railway:traffic_mode": "passenger",
+            "ref": "0007",
+            "start_date": "2003-10-12",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1571935742,
+          "coordinates": [
+            [
+              123.4267690163,
+              41.8168181491
+            ],
+            [
+              123.429177,
+              41.8176606
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in multi-track station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "80",
+            "name": "京哈线",
+            "name:de": "Jingha Bahn",
+            "name:en": "Jingha Line",
+            "name:zh": "京哈线",
+            "name:zh-Hans": "京哈线",
+            "name:zh-Hant": "京哈線",
+            "railway": "rail",
+            "railway:track_ref": "XIV",
+            "railway:traffic_mode": "passenger",
+            "ref": "0007",
+            "start_date": "2003-10-12",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "沈阳北",
+        "available": true,
+        "center": [
+          123.4294958939,
+          41.8172369792
+        ],
+        "platformCorners": [
+          [
+            123.4274909596,
+            41.815660062
+          ],
+          [
+            123.4323994488,
+            41.8173723968
+          ],
+          [
+            123.4315008282,
+            41.8188138964
+          ],
+          [
+            123.426592339,
+            41.8171015616
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.9062970522955849,
+          0.4226412817039221
+        ],
+        "cross_unit_east_north": [
+          -0.4226412817039221,
+          0.9062970522955849
+        ],
+        "axis_bearing_degrees": 64.998545,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.0,
+          225.0
+        ],
+        "platform_lateral_extent_m": [
+          -88.3303,
+          88.3303
+        ],
+        "lateral_extent_m": [
+          -74.3302,
+          74.3304
+        ],
+        "rail_ids": [
+          1364948087,
+          1364948089,
+          1364948091,
+          1364948093,
+          1364948095,
+          1364948097,
+          1364948101,
+          1364948105,
+          1364948182,
+          1364948186,
+          1364948187,
+          1364948188,
+          1364948190,
+          1364948191,
+          1364948192,
+          1364948195,
+          1571935741,
+          1571935742
+        ],
+        "selection_basis": "Verified passenger arrival/departure tracks clipped to fixed 450m longitudinal interval.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 676578837,
+          "accepted_platform_count": 0,
+          "national_rail_candidate_count": 94,
+          "valid_loop_count": 10,
+          "selected_way_count": 18,
+          "rejected_clipped_candidates": []
+        }
+      },
+      "estimated": true,
+      "quality": "low_confidence_station_node_projection_fallback",
+      "centerMethod": "OSM railway=station node projected onto nearby national-rail axis; arrival/departure track midpoint spread (144.2m) exceeds 100m; authorized 450m default length and 12m+2m outer-track lateral margin applied. Lower-confidence longitudinal fallback. No GNSS used.",
+      "osmPlatforms": [],
+      "railWayIds": [
+        1364948087,
+        1364948089,
+        1364948091,
+        1364948093,
+        1364948095,
+        1364948097,
+        1364948101,
+        1364948105,
+        1364948182,
+        1364948186,
+        1364948187,
+        1364948188,
+        1364948190,
+        1364948191,
+        1364948192,
+        1364948195,
+        1571935741,
+        1571935742
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=123.417435,41.805335,123.441435,41.829335",
+        "https://www.openstreetmap.org/node/676578837",
+        "https://www.openstreetmap.org/way/1364948087",
+        "https://www.openstreetmap.org/way/1364948089",
+        "https://www.openstreetmap.org/way/1364948091",
+        "https://www.openstreetmap.org/way/1364948093",
+        "https://www.openstreetmap.org/way/1364948095",
+        "https://www.openstreetmap.org/way/1364948097",
+        "https://www.openstreetmap.org/way/1364948101",
+        "https://www.openstreetmap.org/way/1364948105",
+        "https://www.openstreetmap.org/way/1364948182",
+        "https://www.openstreetmap.org/way/1364948186",
+        "https://www.openstreetmap.org/way/1364948187",
+        "https://www.openstreetmap.org/way/1364948188",
+        "https://www.openstreetmap.org/way/1364948190",
+        "https://www.openstreetmap.org/way/1364948191",
+        "https://www.openstreetmap.org/way/1364948192",
+        "https://www.openstreetmap.org/way/1364948195",
+        "https://www.openstreetmap.org/way/1571935741",
+        "https://www.openstreetmap.org/way/1571935742"
+      ],
+      "notes": [
+        "2026-12-02 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "No mapped OSM platform polygons; all 16 numbered passenger arrival/departure tracks (tracks 1 through 16 across 18 OSM ways, spanning 148.6m transversely) are mapped with subway/bus facilities excluded. Track midpoint spread (144.2m) exceeds 100m due to multi-yard throat geometry; station node projected onto main axis with authorized 450m default longitudinal interval.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-02",
+      "defaultsUsed": {
+        "platformLengthM": 450.0,
+        "platformWidthM": 12.0,
+        "trackToPlatformEdgeClearanceM": 2.0
+      }
     }
   },
   "pointStations": {
@@ -56581,6 +58150,21 @@
       "reviewedRailWayIds": [
         318463683,
         907632267
+      ]
+    },
+    "台安": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no mapped national-rail platform area, centerline, or multipolygon relation, and no arrival/departure side loop geometry. Only the two through 京哈线 main rails are present; under the confirmed rule, station node and through main rails alone do not establish a platform rectangle.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-02",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.413081,41.431939,122.437081,41.455939",
+        "https://www.openstreetmap.org/node/8431451879",
+        "https://www.openstreetmap.org/way/1210176510",
+        "https://www.openstreetmap.org/way/1210176512"
+      ],
+      "reviewedRailWayIds": [
+        1210176510,
+        1210176512
       ]
     }
   },
