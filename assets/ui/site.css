@@ -379,11 +379,13 @@ h1, h2, h3 {
   transition: opacity 0.15s;
 }
 
-svg.rail-conventional .map-track {
+svg.rail-conventional .map-track,
+.map-track-conventional {
   stroke: #6fdc8c;
 }
 
-svg.rail-conventional .map-isolated {
+svg.rail-conventional .map-isolated,
+.map-isolated-conventional {
   fill: #6fdc8c;
 }
 

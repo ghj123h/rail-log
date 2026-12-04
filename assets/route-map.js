@@ -458,18 +458,57 @@
           path.append(riverTitle);
           geometry.append(path);
         }
-        geometry.append(element('path', {
-          d: route.segments.map(segment => pathData(segment, center)).join(''), class: 'map-track', 'vector-effect': 'non-scaling-stroke'
-        }));
+        const hasLayeredTracks = Array.isArray(route.conventionalSegments) && route.conventionalSegments.length > 0;
+        const conventionalSegments = hasLayeredTracks ? route.conventionalSegments : [];
+        const highSpeedSegments = hasLayeredTracks
+          ? (Array.isArray(route.highSpeedSegments) ? route.highSpeedSegments : [])
+          : route.segments;
         const focusPath = element('path', {
           d: '', class: 'map-focus', 'vector-effect': 'non-scaling-stroke'
         });
-        geometry.append(focusPath);
-        svg.append(geometry);
-        const isolated = route.segments.filter(segment => segment.length === 1).map(segment => ({
-          point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})
-        }));
-        for (const item of isolated) svg.append(item.node);
+        let highSpeedGeometry = null;
+        const isolated = [];
+        if (hasLayeredTracks) {
+          // Conventional tracks and isolated points always render beneath high-speed tracks.
+          geometry.append(element('path', {
+            d: conventionalSegments.map(segment => pathData(segment, center)).join(''),
+            class: 'map-track map-track-conventional', 'vector-effect': 'non-scaling-stroke'
+          }));
+          svg.append(geometry);
+          for (const segment of conventionalSegments) {
+            if (segment.length !== 1) continue;
+            const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated map-isolated-conventional'})};
+            isolated.push(item);
+            svg.append(item.node);
+          }
+          highSpeedGeometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', class: 'map-layer-hsr'});
+          if (highSpeedSegments.length) {
+            highSpeedGeometry.append(element('path', {
+              d: highSpeedSegments.map(segment => pathData(segment, center)).join(''),
+              class: 'map-track', 'vector-effect': 'non-scaling-stroke'
+            }));
+          }
+          highSpeedGeometry.append(focusPath);
+          svg.append(highSpeedGeometry);
+          for (const segment of highSpeedSegments) {
+            if (segment.length !== 1) continue;
+            const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})};
+            isolated.push(item);
+            svg.append(item.node);
+          }
+        } else {
+          geometry.append(element('path', {
+            d: route.segments.map(segment => pathData(segment, center)).join(''), class: 'map-track', 'vector-effect': 'non-scaling-stroke'
+          }));
+          geometry.append(focusPath);
+          svg.append(geometry);
+          for (const segment of route.segments) {
+            if (segment.length !== 1) continue;
+            const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})};
+            isolated.push(item);
+            svg.append(item.node);
+          }
+        }
         for (const item of stations) svg.append(item.group);
         const cursorNode = element('circle', {r: 5, class: 'map-cursor', visibility: 'hidden'});
         svg.append(cursorNode);
@@ -539,7 +578,9 @@
         function render() {
           const scale = fitScale * zoom;
           const pathScale = scale / PATH_SCALE;
-          geometry.setAttribute('transform', `matrix(${pathScale} 0 0 ${pathScale} ${width / 2 + offset[0]} ${height / 2 + offset[1]})`);
+          const transform = `matrix(${pathScale} 0 0 ${pathScale} ${width / 2 + offset[0]} ${height / 2 + offset[1]})`;
+          geometry.setAttribute('transform', transform);
+          if (highSpeedGeometry) highSpeedGeometry.setAttribute('transform', transform);
           for (const station of stations) {
             renderStationSymbol(station, screen, scale);
           }

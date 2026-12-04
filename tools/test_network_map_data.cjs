@@ -112,9 +112,9 @@ const recordsRoot = path.resolve(__dirname, '../records');
 const records = JSON.parse(fs.readFileSync(path.join(recordsRoot, 'index.json'), 'utf8'));
 const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, 'route_stations.json'), 'utf8'));
 const routes = records.map(record => JSON.parse(fs.readFileSync(path.join(recordsRoot, `${record.id}.route.json`), 'utf8')));
-// Homepage overview excludes conventional rail before fetching any route files.
-const overviewRecords = records.filter(record => record.railType !== 'conventional');
-const overviewRoutes = routes.filter(route => overviewRecords.some(record => record.id === route.id));
+// Homepage overview includes all published records, including conventional rail.
+const conventionalRecords = records.filter(record => record.railType === 'conventional');
+assert.ok(conventionalRecords.length > 0, 'published catalog includes conventional rail records');
 const nodes = new Map(['network-map-section', 'network-map-summary'].map(id => [id, {open: false, addEventListener() {}, textContent: ''}]));
 const mapBrowser = {window: {}, document: {getElementById: id => nodes.get(id)}};
 vm.runInNewContext(fs.readFileSync(path.resolve(__dirname, '../assets/network-map.js'), 'utf8'), mapBrowser);
@@ -122,10 +122,10 @@ let mountedRecords;
 mapBrowser.window.RailNetworkMap.mount = selected => { mountedRecords = selected; };
 nodes.get('network-map-section').open = true;
 mapBrowser.window.RailNetworkMap.init(records);
-assert.deepEqual(mountedRecords.map(record => record.id), overviewRecords.map(record => record.id));
-assert.equal(mountedRecords.some(record => record.train === 'S206'), false);
+assert.deepEqual(mountedRecords.map(record => record.id), records.map(record => record.id));
+assert.ok(conventionalRecords.every(target => mountedRecords.some(record => record.id === target.id)), 'homepage overview includes conventional rail records');
 assert.equal(mapBrowser.window.RailNetworkMap.showStations, false);
-assert.equal(nodes.get('network-map-summary').textContent, `${overviewRecords.length} 条记录`);
+assert.equal(nodes.get('network-map-summary').textContent, `${records.length} 条记录`);
 mapBrowser.window.RailNetworkMap.init(records, {includeIntermediateStations: true});
 assert.equal(mountedRecords.length, records.length, 'collection selection remains intact');
 assert.equal(mapBrowser.window.RailNetworkMap.showStations, true);
@@ -137,15 +137,21 @@ for (const item of routes) {
     assert.ok(timestamps[index] > timestamps[index - 1], `${item.id}: route timestamps remain strictly increasing`);
   }
 }
-const real = build(overviewRecords, Object.fromEntries(overviewRoutes.map(item => [item.id, item])));
-const endpoints = [...new Set(overviewRecords.flatMap(record => [record.origin, record.destination]).filter(Boolean))].sort();
+const real = build(records, Object.fromEntries(routes.map(item => [item.id, item])));
+const endpoints = [...new Set(records.flatMap(record => [record.origin, record.destination]).filter(Boolean))].sort();
 assert.deepEqual(real.stations.filter(station => station.endpoint).map(station => station.name).sort(), endpoints);
-assert.equal(real.summary.recordCount, overviewRecords.length);
+assert.equal(real.summary.recordCount, records.length);
 assert.equal(real.summary.endpointCount, endpoints.length);
 assert.ok(real.stations.every(station => station.endpoint || station.junction && station.neighbors.length >= 3));
-assert.equal(real.summary.segmentCount, overviewRoutes.reduce((sum, item) => sum + item.segments.length, 0));
-assert.equal(real.summary.pointCount, sumRoutePoints(overviewRoutes));
-assert.ok(real.summary.pointCount <= overviewRecords.reduce((sum, record) => sum + record.sampleCount, 0));
+assert.equal(real.summary.segmentCount, routes.reduce((sum, item) => sum + item.segments.length, 0));
+assert.equal(real.summary.pointCount, sumRoutePoints(routes));
+assert.ok(real.summary.pointCount <= records.reduce((sum, record) => sum + record.sampleCount, 0));
+const conventionalIds = new Set(conventionalRecords.map(record => record.id));
+const expectedConventionalSegments = routes.filter(item => conventionalIds.has(item.id)).flatMap(item => item.segments);
+const expectedHighSpeedSegments = routes.filter(item => !conventionalIds.has(item.id)).flatMap(item => item.segments);
+assert.deepEqual(real.conventionalSegments, expectedConventionalSegments, 'network map splits conventional segments for green underlayer');
+assert.deepEqual(real.highSpeedSegments, expectedHighSpeedSegments, 'network map keeps high-speed segments in the upper layer');
+assert.equal(real.conventionalSegments.length + real.highSpeedSegments.length, real.segments.length);
 
 // A collection receives only its own records and shows all along-line stations.
 // Its bounds come from those records, so later recorded coverage extends it.

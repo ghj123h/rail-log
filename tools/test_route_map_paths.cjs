@@ -172,5 +172,53 @@ async function mountRoute(route, extra = {}) {
       }
     }
   }
-  console.log(`Route path checks passed: string/float32-coincident fixtures, G3976 (seg 73 & setFocus), basemap/rivers, and all ${routeFiles.length} routes (${totalSegments} segments).`);
+  // Verify layered overview network map keeps conventional tracks & isolated points below HSR regardless of record order.
+  const {build} = require('../assets/network-map-data.js');
+  const hsrFixture = {
+    record: {id: 'hsr-first', origin: 'A', destination: 'B'},
+    route: {
+      id: 'hsr-first', coordinateSystem: 'WGS84',
+      stations: [{name: 'A', lon: 116.0, lat: 39.0}, {name: 'B', lon: 116.5, lat: 39.5}],
+      segments: [[[116.0, 39.0, 1], [116.5, 39.5, 2]], [[116.25, 39.25, 3]]]
+    }
+  };
+  const convFixture = {
+    record: {id: 'conv-second', origin: 'A', destination: 'B', railType: 'conventional'},
+    route: {
+      id: 'conv-second', coordinateSystem: 'WGS84',
+      stations: [{name: 'A', lon: 116.0, lat: 39.0}, {name: 'B', lon: 116.5, lat: 39.5}],
+      segments: [[[116.0, 39.0, 4], [116.5, 39.5, 5]], [[116.25, 39.25, 6]]]
+    }
+  };
+  const layeredOverview = build([hsrFixture.record, convFixture.record], [hsrFixture.route, convFixture.route]);
+  const layeredNodes = new Map(['route-map', 'map-message', 'map-zoom-in', 'map-zoom-out', 'map-reset'].map(id => [id, new Node()]));
+  const layeredFrames = [];
+  const layeredCtx = vm.createContext({
+    window: {ROUTE_BASEMAP: {features: []}, ROUTE_RIVERS: {features: []}},
+    document: {getElementById: id => layeredNodes.get(id), createElementNS: (_, tag) => new Node(tag)},
+    ResizeObserver: class {observe() {}},
+    requestAnimationFrame: cb => (layeredFrames.push(cb), layeredFrames.length)
+  });
+  vm.runInContext(component, layeredCtx);
+  const layeredInst = await layeredCtx.window.RailRouteMap.mount({id: 'network', title: 'Layered test', routeMap: layeredOverview}, {labelPlacement: 'auto', showStations: false});
+  assert.ok(layeredInst);
+  const flatLayered = walk(layeredNodes.get('route-map'));
+  const idxConvTrack = flatLayered.findIndex(n => n.getAttribute('class') === 'map-track map-track-conventional');
+  const idxConvIso = flatLayered.findIndex(n => n.getAttribute('class') === 'map-isolated map-isolated-conventional');
+  const idxHsrGroup = flatLayered.findIndex(n => n.getAttribute('class') === 'map-layer-hsr');
+  const idxHsrTrack = flatLayered.findIndex(n => n.getAttribute('class') === 'map-track');
+  const idxHsrIso = flatLayered.findIndex(n => n.getAttribute('class') === 'map-isolated');
+  assert.ok(idxConvTrack >= 0 && idxConvIso >= 0 && idxHsrGroup >= 0 && idxHsrTrack >= 0 && idxHsrIso >= 0, 'all conventional and HSR layers exist');
+  assert.ok(idxConvTrack < idxConvIso && idxConvIso < idxHsrGroup && idxHsrGroup < idxHsrTrack && idxHsrTrack < idxHsrIso,
+    'conventional tracks and isolated points strictly precede HSR tracks and isolated points in SVG paint order');
+  const baseGroup = flatLayered.find(n => n.tagName === 'g' && n.getAttribute('fill') === 'none');
+  const hsrGroup = flatLayered[idxHsrGroup];
+  assert.equal(hsrGroup.getAttribute('transform'), baseGroup.getAttribute('transform'), 'HSR layer shares the exact viewport transform');
+  layeredNodes.get('map-zoom-in').onclick();
+  while (layeredFrames.length) layeredFrames.shift()();
+  assert.equal(hsrGroup.getAttribute('transform'), baseGroup.getAttribute('transform'), 'HSR layer transform stays synced after zoom');
+  parseSubpaths(flatLayered[idxConvTrack].getAttribute('d'), 'layered conventional track');
+  parseSubpaths(flatLayered[idxHsrTrack].getAttribute('d'), 'layered HSR track');
+
+  console.log(`Route path checks passed: string/float32-coincident fixtures, G3976 (seg 73 & setFocus), basemap/rivers, layered conventional/HSR paint order, and all ${routeFiles.length} routes (${totalSegments} segments).`);
 })().catch(error => { console.error(error); process.exitCode = 1; });

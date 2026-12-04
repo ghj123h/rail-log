@@ -50,10 +50,13 @@
     const endpoints = new Set();
     const allStations = new Map();
     const segments = [];
+    const conventionalSegments = [];
+    const highSpeedSegments = [];
     let pointCount = 0;
 
     for (const record of records) {
       const id = record?.id;
+      const isConventional = record?.railType === 'conventional';
       if (typeof id !== 'string' || !id || seenRecords.has(id)) fail(id, '运行记录 ID 缺失或重复。');
       seenRecords.add(id);
       if (typeof record.origin !== 'string' || (!record.origin && record.partial !== true) || typeof record.destination !== 'string' || !record.destination) {
@@ -73,6 +76,8 @@
         }
         // Each original segment remains separate, including isolated samples and gaps.
         segments.push(segment);
+        if (isConventional) conventionalSegments.push(segment);
+        else highSpeedSegments.push(segment);
         pointCount += segment.length;
       }
       if (record.origin) endpoints.add(record.origin);
@@ -113,6 +118,7 @@
 
     return {
       id: 'network', coordinateSystem: 'WGS84', segments, stations,
+      ...(conventionalSegments.length ? {conventionalSegments, highSpeedSegments} : {}),
       summary: {
         recordCount: records.length, segmentCount: segments.length, pointCount,
         stationCount: stations.length, endpointCount: endpoints.size,

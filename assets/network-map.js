@@ -4,7 +4,6 @@ window.RailNetworkMap = {
   pending: null,
   init(records, options = {}) {
     const {title = '总线路图', includeIntermediateStations = false, showStations = includeIntermediateStations, onReady = null} = options;
-    if (!includeIntermediateStations) records = records.filter(record => record.railType !== 'conventional');
     this.title = title;
     this.includeIntermediateStations = includeIntermediateStations;
     this.showStations = showStations;
@@ -46,9 +45,16 @@ window.RailNetworkMap = {
       }));
       const route = window.RailNetworkData.build(records, routes, {includeIntermediateStations: this.includeIntermediateStations});
       const stationScope = this.includeIntermediateStations ? '沿途各站' : '起止与交汇站';
+      const hasConventional = Boolean(route.conventionalSegments?.length);
+      const hasHighSpeed = hasConventional ? Boolean(route.highSpeedSegments?.length) : true;
+      const trackDesc = hasConventional && hasHighSpeed
+        ? '琥珀色为高铁实测轨迹，薄荷绿为普速实测轨迹'
+        : hasConventional
+          ? '薄荷绿为 GNSS 实测轨迹'
+          : '琥珀色为 GNSS 实测轨迹';
       const accessibleLabel = this.showStations
-        ? `${records.length} 趟运行实测汇总的${this.title}，共标注 ${route.stations.length} 座${stationScope}。琥珀色为 GNSS 实测轨迹，蓝色为黄河与长江。`
-        : `${records.length} 趟运行实测汇总的${this.title}。琥珀色为 GNSS 实测轨迹，蓝色为黄河与长江。`;
+        ? `${records.length} 趟运行实测汇总的${this.title}，共标注 ${route.stations.length} 座${stationScope}。${trackDesc}，蓝色为黄河与长江。`
+        : `${records.length} 趟运行实测汇总的${this.title}。${trackDesc}，蓝色为黄河与长江。`;
       const instance = await window.RailRouteMap.mount({id: 'network', title: this.title, routeMap: route}, {
         labelPlacement: 'auto',
         showStations: this.showStations,
