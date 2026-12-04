@@ -137,6 +137,222 @@
     if (!station.markerVertices) return 0;
     return Math.max(0, ...station.markerVertices.map(point => point[0] * normal[0] + point[1] * normal[1] - 3.4));
   }
+  const COMPASS_NORMALS = [
+    [1, 0], [-1, 0], [0, -1], [0, 1],
+    [Math.SQRT1_2, -Math.SQRT1_2], [Math.SQRT1_2, Math.SQRT1_2],
+    [-Math.SQRT1_2, -Math.SQRT1_2], [-Math.SQRT1_2, Math.SQRT1_2]
+  ];
+  function rectOverlapArea(a, b, padding = 0) {
+    return Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0]) + padding)
+      * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]) + padding);
+  }
+  function boxDistToPoint(box, px, py) {
+    const dx = Math.max(box[0] - px, 0, px - box[2]);
+    const dy = Math.max(box[1] - py, 0, py - box[3]);
+    return Math.hypot(dx, dy);
+  }
+  function segmentHitsBox(ax, ay, bx, by, box) {
+    if (Math.max(ax, bx) < box[0] || Math.min(ax, bx) > box[2] || Math.max(ay, by) < box[1] || Math.min(ay, by) > box[3]) {
+      return false;
+    }
+    const dx = bx - ax, dy = by - ay;
+    let t0 = 0, t1 = 1;
+    const checks = [[-dx, ax - box[0]], [dx, box[2] - ax], [-dy, ay - box[1]], [dy, box[3] - ay]];
+    for (const [p, q] of checks) {
+      if (p === 0) {
+        if (q < 0) return false;
+      } else {
+        const r = q / p;
+        if (p < 0) {
+          if (r > t1) return false;
+          if (r > t0) t0 = r;
+        } else {
+          if (r < t0) return false;
+          if (r < t1) t1 = r;
+        }
+      }
+    }
+    return t0 <= t1;
+  }
+  function segmentsCross(a, b, c, d) {
+    const cross = (u, v, w) => (v[0] - u[0]) * (w[1] - u[1]) - (v[1] - u[1]) * (w[0] - u[0]);
+    const d1 = cross(a, b, c), d2 = cross(a, b, d);
+    const d3 = cross(c, d, a), d4 = cross(c, d, b);
+    return ((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0));
+  }
+  function placeTrackLabels(stations, track, projectedSegments, stationPoints, screen, scale, side, width, height, zoom) {
+    const points = stations.map(station => screen(station.point));
+    const markerBoxes = stations.map((station, index) => {
+      const [x, y] = points[index];
+      const [rx, ry] = station.markerBounds;
+      return [x - rx, y - ry, x + rx, y + ry];
+    });
+    const nearestIndex = points.map((point, index) => {
+      let best = -1, bestDist2 = Infinity;
+      for (let other = 0; other < points.length; other++) {
+        if (other === index) continue;
+        const dist2 = (point[0] - points[other][0]) ** 2 + (point[1] - points[other][1]) ** 2;
+        if (dist2 < bestDist2) { bestDist2 = dist2; best = other; }
+      }
+      return {index: best, dist: Math.sqrt(bestDist2)};
+    });
+
+    // Screen-space track edges grouped by bounding boxes for fast local collision tests.
+    const screenSegments = projectedSegments.map(segment => {
+      const pts = segment.map(screen);
+      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+      for (const [px, py] of pts) {
+        if (px < minX) minX = px;
+        if (py < minY) minY = py;
+        if (px > maxX) maxX = px;
+        if (py > maxY) maxY = py;
+      }
+      return {pts, box: [minX, minY, maxX, maxY]};
+    });
+
+    const candidateSets = stations.map((station, index) => {
+      const [x, y] = points[index];
+      const {bounds} = station;
+      const fixedLeft = station.label.textContent === '石家庄';
+      const preferred = labelNormal(station, track, stationPoints, scale, side);
+      const rawDirs = [];
+      if (fixedLeft) {
+        rawDirs.push({dir: [-1, 0], gap: 18, pref: 0});
+      } else {
+        const pushDir = (dir, pref) => {
+          const len = Math.hypot(dir[0], dir[1]);
+          if (!len) return;
+          const unit = [dir[0] / len, dir[1] / len];
+          if (rawDirs.some(existing => existing.dir[0] * unit[0] + existing.dir[1] * unit[1] > 0.995)) return;
+          rawDirs.push({dir: unit, gap: 9 + symbolClearance(station, unit), pref});
+        };
+        pushDir(preferred, 0);
+        pushDir([-preferred[0], -preferred[1]], 1);
+        const near = nearestIndex[index];
+        if (near.index >= 0 && near.dist > 1 && near.dist < 85) {
+          pushDir([x - points[near.index][0], y - points[near.index][1]], 1.5);
+        }
+        for (const compass of COMPASS_NORMALS) {
+          const align = 1 - (compass[0] * preferred[0] + compass[1] * preferred[1]);
+          pushDir(compass, 2 + 0.25 * align);
+        }
+      }
+      const searchR = Math.hypot(bounds.width, bounds.height) + 45;
+      const localEdges = [];
+      if (!fixedLeft) {
+        const localBox = [x - searchR, y - searchR, x + searchR, y + searchR];
+        for (const seg of screenSegments) {
+          if (seg.box[2] < localBox[0] || seg.box[0] > localBox[2] || seg.box[3] < localBox[1] || seg.box[1] > localBox[3]) continue;
+          const pts = seg.pts;
+          for (let k = 0; k + 1 < pts.length; k++) {
+            const a = pts[k], b = pts[k + 1];
+            if (Math.max(a[0], b[0]) < localBox[0] || Math.min(a[0], b[0]) > localBox[2]
+              || Math.max(a[1], b[1]) < localBox[1] || Math.min(a[1], b[1]) > localBox[3]) continue;
+            localEdges.push([a[0], a[1], b[0], b[1]]);
+          }
+        }
+      }
+      return rawDirs.map(({dir, gap, pref}) => {
+        const [dx, dy] = labelOffset(dir, bounds, gap);
+        const cx = x + dx, cy = y + dy;
+        const box = [cx - bounds.width / 2, cy - bounds.height / 2, cx + bounds.width / 2, cy + bounds.height / 2];
+        // Precompute static cost (markers, ambiguity toward other stations, track hits, viewport clip).
+        let staticCost = pref;
+        if (!fixedLeft) {
+          for (let j = 0; j < stations.length; j++) {
+            if (j === index) continue;
+            const mOv = rectOverlapArea(box, markerBoxes[j], 2);
+            if (mOv > 0) staticCost += mOv * 25;
+          }
+          const dSelf = boxDistToPoint(box, x, y);
+          const checkLimit = Math.max(bounds.width, bounds.height) + 120;
+          for (let j = 0; j < stations.length; j++) {
+            if (j === index) continue;
+            const [ox, oy] = points[j];
+            const distStations = Math.hypot(ox - x, oy - y);
+            if (distStations > checkLimit) continue;
+            const dOther = boxDistToPoint(box, ox, oy);
+            if (dOther < dSelf + 8) {
+              const deficit = dSelf + 8 - dOther;
+              staticCost += deficit * deficit * 40;
+            }
+            if (distStations > 1 && distStations < 80) {
+              const dot = (dir[0] * (ox - x) + dir[1] * (oy - y)) / distStations;
+              if (dot > 0.25) staticCost += dot * (80 - distStations) * 8;
+            }
+          }
+          if (localEdges.length) {
+            const padBox = [box[0] - 2, box[1] - 2, box[2] + 2, box[3] + 2];
+            let hits = 0;
+            for (const [ax, ay, bx, by] of localEdges) {
+              if (segmentHitsBox(ax, ay, bx, by, padBox)) {
+                hits++;
+                if (hits >= 5) break;
+              }
+            }
+            staticCost += hits * 180;
+          }
+          if (zoom <= 1.01 && width > 20 && height > 20) {
+            const outside = bounds.width * bounds.height - rectOverlapArea(box, [4, 4, width - 4, height - 4]);
+            if (outside > 0) staticCost += outside * 15;
+          }
+        }
+        return {dir, dx, dy, center: [cx, cy], box, staticCost};
+      });
+    });
+
+    const chosen = new Array(stations.length).fill(null);
+    const order = stations.map((_, index) => index).sort((a, b) => {
+      const aFixed = stations[a].label.textContent === '石家庄' ? 0 : 1;
+      const bFixed = stations[b].label.textContent === '石家庄' ? 0 : 1;
+      return aFixed - bFixed || nearestIndex[a].dist - nearestIndex[b].dist || a - b;
+    });
+
+    function scoreCandidate(index, candidate) {
+      let cost = candidate.staticCost;
+      const pSelf = points[index];
+      for (let j = 0; j < stations.length; j++) {
+        if (j === index || !chosen[j]) continue;
+        const other = chosen[j];
+        const ov = rectOverlapArea(candidate.box, other.box, 3);
+        if (ov > 0) cost += ov * 6;
+        const pOther = points[j];
+        const distStations = Math.hypot(pOther[0] - pSelf[0], pOther[1] - pSelf[1]);
+        if (distStations < 120 && segmentsCross(pSelf, candidate.center, pOther, other.center)) {
+          cost += 4000;
+        }
+        if (distStations < 70 && Math.abs(pOther[1] - pSelf[1]) > 6
+          && (pOther[1] - pSelf[1]) * (other.center[1] - candidate.center[1]) < 0) {
+          cost += 3000;
+        }
+      }
+      return cost;
+    }
+
+    for (let pass = 0; pass < 2; pass++) {
+      for (const index of order) {
+        const candidates = candidateSets[index];
+        if (candidates.length === 1) {
+          chosen[index] = candidates[0];
+          continue;
+        }
+        let best = candidates[0], bestScore = Infinity;
+        for (const candidate of candidates) {
+          const score = scoreCandidate(index, candidate);
+          if (score < bestScore) { best = candidate; bestScore = score; }
+          if (score === 0) break;
+        }
+        chosen[index] = best;
+      }
+    }
+
+    for (let index = 0; index < stations.length; index++) {
+      const station = stations[index];
+      const pick = chosen[index];
+      station.label.setAttribute('x', pick.dx - station.bounds.x - station.bounds.width / 2);
+      station.label.setAttribute('y', pick.dy - station.bounds.y - station.bounds.height / 2);
+    }
+  }
   function placeOverviewLabels(stations, screen, width, height) {
     const placed = [];
     const points = stations.map(station => screen(station.point));
@@ -326,13 +542,9 @@
           geometry.setAttribute('transform', `matrix(${pathScale} 0 0 ${pathScale} ${width / 2 + offset[0]} ${height / 2 + offset[1]})`);
           for (const station of stations) {
             renderStationSymbol(station, screen, scale);
-            if (followTrack && scale !== labelScale) {
-              const normal = labelNormal(station, track, stationPoints, scale, side);
-              const gap = station.label.textContent === '石家庄' ? 18 : 9 + symbolClearance(station, normal);
-              const [dx, dy] = labelOffset(normal, station.bounds, gap);
-              station.label.setAttribute('x', dx - station.bounds.x - station.bounds.width / 2);
-              station.label.setAttribute('y', dy - station.bounds.y - station.bounds.height / 2);
-            }
+          }
+          if (followTrack && scale !== labelScale && stations.length) {
+            placeTrackLabels(stations, track, projectedSegments, stationPoints, screen, scale, side, width, height, zoom);
           }
           if (overviewLabels && stations.length) placeOverviewLabels(stations, screen, width, height);
           labelScale = scale;

@@ -3,7 +3,7 @@
   "coordinateSystem": "WGS84",
   "coordinateMethod": "Public AMap station POI coordinates are GCJ-02. Catalog lon/lat uses an iterative inverse of the existing project transform; precision is approximate. The map generator replaces references with nearby actual WGS84 GNSS samples where available. Guang’anmen uses the WGS84 OpenStreetMap station node.",
   "stationScope": "全部展示区间起终点与沿途已建车站，包括不办客、暂停办客车站；不含线路所。京津现有记录已明确标记的永乐预留站作为命名位置保留，不扩展其他未来/未建站。",
-  "checkedOn": "2026-12-02",
+  "checkedOn": "2026-12-04",
   "stations": {
     "临清东": {
       "lon": 115.7568902,
@@ -2127,6 +2127,150 @@
       ],
       "coordinateMethod": "Public WGS84 OSM national-rail station node.",
       "osmStationNode": 676578837
+    },
+    "沈阳": {
+      "lon": 123.3879307,
+      "lat": 41.7924481,
+      "sources": [
+        {
+          "title": "沈阳 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/6179162407"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 6179162407
+    },
+    "沈阳南": {
+      "lon": 123.3998162,
+      "lat": 41.6660114,
+      "sources": [
+        {
+          "title": "沈阳南 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/6179162253"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 6179162253
+    },
+    "辽阳": {
+      "lon": 123.1630969,
+      "lat": 41.2795739,
+      "sources": [
+        {
+          "title": "辽阳 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/1609370268"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 1609370268
+    },
+    "鞍山西": {
+      "lon": 122.9089799,
+      "lat": 41.1164154,
+      "sources": [
+        {
+          "title": "鞍山西 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/6179162252"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 6179162252
+    },
+    "海城西": {
+      "lon": 122.6544762,
+      "lat": 40.9122253,
+      "sources": [
+        {
+          "title": "海城西 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/2747847515"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 2747847515
+    },
+    "营口东": {
+      "lon": 122.4233576,
+      "lat": 40.6235784,
+      "sources": [
+        {
+          "title": "营口东 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/2681224174"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 2681224174
+    },
+    "盖州西": {
+      "lon": 122.2690403,
+      "lat": 40.4028941,
+      "sources": [
+        {
+          "title": "盖州西 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/2427157471"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 2427157471
+    },
+    "鲅鱼圈": {
+      "lon": 122.0898847,
+      "lat": 40.1865964,
+      "sources": [
+        {
+          "title": "鲅鱼圈 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/4391476630"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 4391476630
+    },
+    "瓦房店西": {
+      "lon": 121.8330306,
+      "lat": 39.6557663,
+      "sources": [
+        {
+          "title": "瓦房店西 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9179735859"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 9179735859
+    },
+    "金普": {
+      "lon": 121.8080027,
+      "lat": 39.3288894,
+      "sources": [
+        {
+          "title": "金普 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/2832751253"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 2832751253
+    },
+    "大连北": {
+      "lon": 121.6024008,
+      "lat": 39.0157452,
+      "sources": [
+        {
+          "title": "大连北 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/8083924038"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 8083924038
+    },
+    "大连": {
+      "lon": 121.6277343,
+      "lat": 38.9216608,
+      "sources": [
+        {
+          "title": "大连 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/7913022526"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 7913022526
     }
   },
   "routes": {
@@ -2407,6 +2551,20 @@
       "台安",
       "辽中",
       "沈阳北"
+    ],
+    "261204123118": [
+      "沈阳",
+      "沈阳南",
+      "辽阳",
+      "鞍山西",
+      "海城西",
+      "营口东",
+      "盖州西",
+      "鲅鱼圈",
+      "瓦房店西",
+      "金普",
+      "大连北",
+      "大连"
     ]
   },
   "routeSources": {
@@ -2714,6 +2872,12 @@
       {
         "title": "京哈线（秦沈段） · OpenStreetMap 线路关系",
         "url": "https://www.openstreetmap.org/relation/198494"
+      }
+    ],
+    "261204123118": [
+      {
+        "title": "沈大高速线（哈大高速铁路） · OpenStreetMap 节点与轨道几何",
+        "url": "https://www.openstreetmap.org/node/6179162407"
       }
     ]
   },

@@ -235,7 +235,7 @@ function footprintFrame(footprint) {
     assert.equal(Boolean(station.platform), !sparse.has(station.name), `${station.name}: uses the selected station geometry policy`);
     if (station.platform) assert.ok([4, 5].includes(station.platform.corners.length));
   }
-  assert.equal(seen.size, 140);
+  assert.equal(seen.size, 152);
 
   // The display boundary uses clearance from the outer arrival/departure track,
   // keeping the source platform extent and longitudinal endpoints unchanged.
@@ -344,6 +344,29 @@ function footprintFrame(footprint) {
         assert.ok(Math.abs(middle) < .01, `${fixture.name}: Shijiazhuang stays horizontally left of anchor at zoom ${zoom}, width ${width}`);
       }
     }
+  }
+  const g8178 = routes.find(route => route.id === '261204123118');
+  if (g8178) {
+    const g8178View = await mount(g8178);
+    g8178View.resize(560, 620); g8178View.flush();
+    const labelInfo = name => {
+      const group = classed(g8178View.root, 'map-station').find(node => node.children.some(child => child.tagName === 'text' && child.textContent === name));
+      assert.ok(group, `G8178 includes station ${name}`);
+      const [sx, sy] = numbers(group.getAttribute('transform'));
+      const text = group.children.find(node => node.tagName === 'text');
+      const bbox = text.getBBox();
+      const lx = sx + Number(text.getAttribute('x')) + bbox.x;
+      const ly = sy + Number(text.getAttribute('y')) + bbox.y;
+      return {sx, sy, box: [lx, ly, lx + bbox.width, ly + bbox.height], cx: lx + bbox.width / 2, cy: ly + bbox.height / 2};
+    };
+    const boxDist = (box, px, py) => Math.hypot(Math.max(box[0] - px, 0, px - box[2]), Math.max(box[1] - py, 0, py - box[3]));
+    const dalianbei = labelInfo('大连北'), dalian = labelInfo('大连');
+    assert.ok(dalianbei.sy < dalian.sy && dalianbei.cy < dalian.cy, 'G8178 keeps Dalianbei label above Dalian without vertical inversion');
+    assert.ok(boxDist(dalianbei.box, dalianbei.sx, dalianbei.sy) < boxDist(dalianbei.box, dalian.sx, dalian.sy), 'Dalianbei label stays closer to Dalianbei than to Dalian');
+    assert.ok(boxDist(dalian.box, dalian.sx, dalian.sy) < boxDist(dalian.box, dalianbei.sx, dalianbei.sy), 'Dalian label stays closer to Dalian than to Dalianbei');
+    const overlap = Math.max(0, Math.min(dalianbei.box[2], dalian.box[2]) - Math.max(dalianbei.box[0], dalian.box[0]))
+      * Math.max(0, Math.min(dalianbei.box[3], dalian.box[3]) - Math.max(dalianbei.box[1], dalian.box[1]));
+    assert.equal(overlap, 0, 'Dalianbei and Dalian labels do not overlap');
   }
   console.log(`Station footprint checks passed: visibility, zoom, coverage, initial fit, aggregation, ${seen.size} station policies, outer-track clearance at ${stationsWithArrivalTracks} stations, original platform extent at ${stationsWithoutArrivalTracks} stations, all 486 Cangzhou samples and unchanged anchor centers/circles.`);
 })().catch(error => {console.error(error); process.exitCode = 1;});
