@@ -97,18 +97,22 @@
         `<span><strong>${dateSpanText(members)}</strong></span>`,
         `<span><strong>${totalSamples.toLocaleString('zh-CN')}</strong>个采样</span>`
       ].join('');
-      $('network-map-title').textContent = `${collection.title}线路图`;
-
       const grid = $('run-grid');
       grid.innerHTML = members.map(RL.cardHtml).join('');
       $('collection-empty').hidden = members.length > 0;
       setupFilter(grid, members);
       RL.lazyCards(grid);
 
-      window.RailNetworkMap.init(members, {
-        title: `${collection.title}线路图`,
-        includeIntermediateStations: true
-      });
+      const showMap = collection.showMap !== false;
+      const mapSection = $('network-map-section');
+      if (mapSection) mapSection.hidden = !showMap;
+      if (showMap) {
+        $('network-map-title').textContent = `${collection.title}线路图`;
+        window.RailNetworkMap.init(members, {
+          title: `${collection.title}线路图`,
+          includeIntermediateStations: true
+        });
+      }
       return;
     }
 

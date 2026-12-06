@@ -406,9 +406,11 @@
           throw new Error('线路文件与本条记录对不上。');
         }
         const stationCount = new Set(route.stations.map(station => station.name)).size;
-        const conventional = trip.railType === 'conventional';
-        const defaultLabel = `${trip.origin ? `${trip.origin}至` : ''}${trip.destination}的 GNSS 实测线路图${showStations ? `，包含 ${stationCount} 座车站` : ''}。${conventional ? '薄荷绿' : '琥珀色'}线为 GNSS 实测轨迹，蓝色线为黄河与长江。`;
-        const svg = element('svg', {role: 'img', class: conventional ? 'rail-conventional' : '', 'aria-label': options.accessibleLabel || defaultLabel});
+        const railType = trip.railType === 'conventional' ? 'conventional' : trip.railType === 'metro' ? 'metro' : '';
+        const railClass = railType ? `rail-${railType}` : '';
+        const colorName = railType === 'metro' ? '紫罗兰色' : railType === 'conventional' ? '薄荷绿' : '琥珀色';
+        const defaultLabel = `${trip.origin ? `${trip.origin}至` : ''}${trip.destination}的 GNSS 实测线路图${showStations ? `，包含 ${stationCount} 座车站` : ''}。${colorName}线为 GNSS 实测轨迹，蓝色线为黄河与长江。`;
+        const svg = element('svg', {role: 'img', class: railClass, 'aria-label': options.accessibleLabel || defaultLabel});
         const title = element('title');
         title.textContent = `${trip.title} · 沿途线路`;
         svg.append(title);
@@ -458,30 +460,48 @@
           path.append(riverTitle);
           geometry.append(path);
         }
-        const hasLayeredTracks = Array.isArray(route.conventionalSegments) && route.conventionalSegments.length > 0;
-        const conventionalSegments = hasLayeredTracks ? route.conventionalSegments : [];
+        const metroSegments = Array.isArray(route.metroSegments) ? route.metroSegments : [];
+        const conventionalSegments = Array.isArray(route.conventionalSegments) ? route.conventionalSegments : [];
+        const hasLayeredTracks = conventionalSegments.length > 0 || metroSegments.length > 0;
         const highSpeedSegments = hasLayeredTracks
           ? (Array.isArray(route.highSpeedSegments) ? route.highSpeedSegments : [])
           : route.segments;
         const focusPath = element('path', {
           d: '', class: 'map-focus', 'vector-effect': 'non-scaling-stroke'
         });
-        let highSpeedGeometry = null;
+        const extraGeometries = [];
         const isolated = [];
         if (hasLayeredTracks) {
-          // Conventional tracks and isolated points always render beneath high-speed tracks.
-          geometry.append(element('path', {
-            d: conventionalSegments.map(segment => pathData(segment, center)).join(''),
-            class: 'map-track map-track-conventional', 'vector-effect': 'non-scaling-stroke'
-          }));
+          // Paint order (bottom to top): metro -> conventional -> high-speed.
+          if (metroSegments.length) {
+            geometry.append(element('path', {
+              d: metroSegments.map(segment => pathData(segment, center)).join(''),
+              class: 'map-track map-track-metro', 'vector-effect': 'non-scaling-stroke'
+            }));
+          }
           svg.append(geometry);
-          for (const segment of conventionalSegments) {
+          for (const segment of metroSegments) {
             if (segment.length !== 1) continue;
-            const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated map-isolated-conventional'})};
+            const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated map-isolated-metro'})};
             isolated.push(item);
             svg.append(item.node);
           }
-          highSpeedGeometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', class: 'map-layer-hsr'});
+          if (conventionalSegments.length) {
+            const convGeometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', class: 'map-layer-conventional'});
+            convGeometry.append(element('path', {
+              d: conventionalSegments.map(segment => pathData(segment, center)).join(''),
+              class: 'map-track map-track-conventional', 'vector-effect': 'non-scaling-stroke'
+            }));
+            svg.append(convGeometry);
+            extraGeometries.push(convGeometry);
+            for (const segment of conventionalSegments) {
+              if (segment.length !== 1) continue;
+              const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated map-isolated-conventional'})};
+              isolated.push(item);
+              svg.append(item.node);
+            }
+          }
+          const highSpeedGeometry = element('g', {'aria-hidden': 'true', fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', class: 'map-layer-hsr'});
           if (highSpeedSegments.length) {
             highSpeedGeometry.append(element('path', {
               d: highSpeedSegments.map(segment => pathData(segment, center)).join(''),
@@ -490,6 +510,7 @@
           }
           highSpeedGeometry.append(focusPath);
           svg.append(highSpeedGeometry);
+          extraGeometries.push(highSpeedGeometry);
           for (const segment of highSpeedSegments) {
             if (segment.length !== 1) continue;
             const item = {point: project(segment[0]), node: element('circle', {r: 1.5, class: 'map-isolated'})};
@@ -555,7 +576,7 @@
           const hasFocus = start != null && end != null && Number.isFinite(start) && Number.isFinite(end) && end >= start;
           if (!hasFocus) {
             focusPath.setAttribute('d', '');
-            svg.setAttribute('class', conventional ? 'rail-conventional' : '');
+            svg.setAttribute('class', railClass);
             return;
           }
           const parts = [];
@@ -573,14 +594,14 @@
             if (run.length >= 2) parts.push(pathData(run, center));
           }
           focusPath.setAttribute('d', parts.join(''));
-          svg.setAttribute('class', [conventional ? 'rail-conventional' : '', 'has-focus'].join(' ').trim());
+          svg.setAttribute('class', [railClass, 'has-focus'].join(' ').trim());
         }
         function render() {
           const scale = fitScale * zoom;
           const pathScale = scale / PATH_SCALE;
           const transform = `matrix(${pathScale} 0 0 ${pathScale} ${width / 2 + offset[0]} ${height / 2 + offset[1]})`;
           geometry.setAttribute('transform', transform);
-          if (highSpeedGeometry) highSpeedGeometry.setAttribute('transform', transform);
+          for (const layer of extraGeometries) layer.setAttribute('transform', transform);
           for (const station of stations) {
             renderStationSymbol(station, screen, scale);
           }

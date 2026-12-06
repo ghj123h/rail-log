@@ -12,6 +12,32 @@
     "sampleCount": 6406
   },
   {
+    "id": "261205134837",
+    "title": "大连L12（旅顺—河口）",
+    "train": "大连L12",
+    "origin": "旅顺",
+    "destination": "河口",
+    "partial": false,
+    "beta": false,
+    "railType": "metro",
+    "start": 1796449736000,
+    "end": 1796451549000,
+    "sampleCount": 1490
+  },
+  {
+    "id": "261205101708",
+    "title": "大连L12（河口—旅顺）",
+    "train": "大连L12",
+    "origin": "河口",
+    "destination": "旅顺",
+    "partial": false,
+    "beta": false,
+    "railType": "metro",
+    "start": 1796437143946,
+    "end": 1796438956000,
+    "sampleCount": 1582
+  },
+  {
     "id": "261204123118",
     "title": "G8178 次（沈阳—大连）",
     "train": "G8178",

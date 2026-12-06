@@ -147,15 +147,23 @@ assert.equal(real.summary.segmentCount, routes.reduce((sum, item) => sum + item.
 assert.equal(real.summary.pointCount, sumRoutePoints(routes));
 assert.ok(real.summary.pointCount <= records.reduce((sum, record) => sum + record.sampleCount, 0));
 const conventionalIds = new Set(conventionalRecords.map(record => record.id));
+const metroRecords = records.filter(record => record.railType === 'metro');
+assert.ok(metroRecords.length > 0, 'published catalog includes metro records');
+const metroIds = new Set(metroRecords.map(record => record.id));
+const expectedMetroSegments = routes.filter(item => metroIds.has(item.id)).flatMap(item => item.segments);
 const expectedConventionalSegments = routes.filter(item => conventionalIds.has(item.id)).flatMap(item => item.segments);
-const expectedHighSpeedSegments = routes.filter(item => !conventionalIds.has(item.id)).flatMap(item => item.segments);
+const expectedHighSpeedSegments = routes.filter(item => !conventionalIds.has(item.id) && !metroIds.has(item.id)).flatMap(item => item.segments);
+assert.deepEqual(real.metroSegments, expectedMetroSegments, 'network map splits metro segments for violet underlayer');
 assert.deepEqual(real.conventionalSegments, expectedConventionalSegments, 'network map splits conventional segments for green underlayer');
 assert.deepEqual(real.highSpeedSegments, expectedHighSpeedSegments, 'network map keeps high-speed segments in the upper layer');
-assert.equal(real.conventionalSegments.length + real.highSpeedSegments.length, real.segments.length);
+assert.equal(real.metroSegments.length + real.conventionalSegments.length + real.highSpeedSegments.length, real.segments.length);
 
 // A collection receives only its own records and shows all along-line stations.
 // Its bounds come from those records, so later recorded coverage extends it.
 const collections = JSON.parse(fs.readFileSync(path.join(recordsRoot, 'collections.json'), 'utf8'));
+const metroCollection = collections.find(collection => collection.id === 'metro');
+assert.ok(metroCollection && metroCollection.showMap === false, 'metro collection disables route map rendering');
+assert.ok(metroRecords.every(record => metroCollection.recordIds.includes(record.id)), 'metro collection contains metro runs');
 const jingjin = collections.find(collection => collection.id === 'jingjin');
 const collectionRecords = records.filter(record => jingjin.recordIds.includes(record.id));
 const collectionRoutes = routes.filter(item => jingjin.recordIds.includes(item.id));

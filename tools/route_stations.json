@@ -2439,6 +2439,78 @@
       ],
       "coordinateMethod": "Public WGS84 OSM national-rail station node.",
       "osmStationNode": 582810252
+    },
+    "河口": {
+      "lon": 121.5088445,
+      "lat": 38.8428301,
+      "sources": [
+        {
+          "title": "河口 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9006301319"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9006301319
+    },
+    "蔡大岭": {
+      "lon": 121.4895348,
+      "lat": 38.8500697,
+      "sources": [
+        {
+          "title": "蔡大岭 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9162046999"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9162046999
+    },
+    "黄泥川": {
+      "lon": 121.4436374,
+      "lat": 38.8547888,
+      "sources": [
+        {
+          "title": "黄泥川 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9162047001"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9162047001
+    },
+    "龙王塘": {
+      "lon": 121.3979981,
+      "lat": 38.8347155,
+      "sources": [
+        {
+          "title": "龙王塘 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9162046998"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9162046998
+    },
+    "塔河湾": {
+      "lon": 121.3361665,
+      "lat": 38.8225783,
+      "sources": [
+        {
+          "title": "塔河湾 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9162047000"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9162047000
+    },
+    "旅顺": {
+      "lon": 121.2475828,
+      "lat": 38.8430807,
+      "sources": [
+        {
+          "title": "旅顺 · OpenStreetMap 大连地铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9162046997"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM subway station node.",
+      "osmStationNode": 9162046997
     }
   },
   "routes": {
@@ -2750,6 +2822,22 @@
       "东港北",
       "丹东西",
       "丹东"
+    ],
+    "261205101708": [
+      "河口",
+      "蔡大岭",
+      "黄泥川",
+      "龙王塘",
+      "塔河湾",
+      "旅顺"
+    ],
+    "261205134837": [
+      "旅顺",
+      "塔河湾",
+      "龙王塘",
+      "黄泥川",
+      "蔡大岭",
+      "河口"
     ]
   },
   "routeSources": {
@@ -3069,6 +3157,18 @@
       {
         "title": "丹大快速铁路（丹大线） · OpenStreetMap 节点与轨道几何",
         "url": "https://www.openstreetmap.org/node/582810252"
+      }
+    ],
+    "261205101708": [
+      {
+        "title": "大连地铁 12 号线（河口—旅顺） · OpenStreetMap 地铁线路关系",
+        "url": "https://www.openstreetmap.org/relation/5492211"
+      }
+    ],
+    "261205134837": [
+      {
+        "title": "大连地铁 12 号线（河口—旅顺） · OpenStreetMap 地铁线路关系",
+        "url": "https://www.openstreetmap.org/relation/5492211"
       }
     ]
   },

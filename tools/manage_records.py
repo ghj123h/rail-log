@@ -177,9 +177,14 @@ def import_log(args: argparse.Namespace) -> dict:
         cleaned_samples = raw_samples
         speed_removed = 0
 
+    title = (
+        f"{args.train}（{args.origin}—{args.destination}）"
+        if args.rail_type == "metro"
+        else f"{args.train} 次（{args.origin}—{args.destination}）"
+    )
     trip: dict = {
         "id": record_id,
-        "title": f"{args.train} 次（{args.origin}—{args.destination}）",
+        "title": title,
         "train": args.train,
         "origin": args.origin,
         "destination": args.destination,

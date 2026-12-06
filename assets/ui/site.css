@@ -394,6 +394,21 @@ svg.rail-conventional .map-station-point {
   stroke: #6fdc8c;
 }
 
+svg.rail-metro .map-track,
+.map-track-metro {
+  stroke: #c084fc;
+}
+
+svg.rail-metro .map-isolated,
+.map-isolated-metro {
+  fill: #c084fc;
+}
+
+svg.rail-metro .map-station-platform,
+svg.rail-metro .map-station-point {
+  stroke: #c084fc;
+}
+
 svg.has-focus .map-track {
   opacity: 0.35;
 }

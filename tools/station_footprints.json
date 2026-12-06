@@ -67756,6 +67756,262 @@
         "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
       ],
       "checkedOn": "2026-12-06"
+    },
+    "河口": {
+      "center": [
+        121.5088339647,
+        38.8428257836
+      ],
+      "corners": [
+        [
+          121.5080878103,
+          38.8420905565
+        ],
+        [
+          121.5099713982,
+          38.8431254477
+        ],
+        [
+          121.5095772069,
+          38.8435642526
+        ],
+        [
+          121.5076936189,
+          38.8425293614
+        ]
+      ],
+      "lengthM": 199.851,
+      "widthM": 59.533,
+      "platformCorners": [
+        [
+          121.5079486711,
+          38.8422454431
+        ],
+        [
+          121.509832259,
+          38.8432803343
+        ],
+        [
+          121.5097192583,
+          38.8434061242
+        ],
+        [
+          121.5078356704,
+          38.842371233
+        ]
+      ],
+      "platformLengthM": 199.851,
+      "platformWidthM": 17.066,
+      "arrivalTracks": [
+        {
+          "wayId": 743717446,
+          "coordinates": [
+            [
+              121.5097120474,
+              38.8434141512
+            ],
+            [
+              121.5087723,
+              38.8429015
+            ],
+            [
+              121.5078260475,
+              38.8423819449
+            ]
+          ],
+          "basis": "Accepted direct subway passenger-platform-facing track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "layer": "-2",
+            "name": "大连地铁1号线",
+            "name:en": "Dalian Metro Line 1",
+            "operator": "大连交通集团",
+            "railway": "subway",
+            "tunnel": "yes"
+          }
+        },
+        {
+          "wayId": 1153000755,
+          "coordinates": [
+            [
+              121.5079551354,
+              38.8422382472
+            ],
+            [
+              121.5089006,
+              38.8427573
+            ],
+            [
+              121.5098373465,
+              38.8432746711
+            ]
+          ],
+          "basis": "Accepted direct subway passenger-platform-facing track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "layer": "-2",
+            "name": "大连地铁1号线",
+            "name:en": "Dalian Metro Line 1",
+            "operator": "大连交通集团",
+            "railway": "subway",
+            "tunnel": "yes"
+          }
+        },
+        {
+          "wayId": 1155282200,
+          "coordinates": [
+            [
+              121.5078865803,
+              38.8423145612
+            ],
+            [
+              121.508834,
+              38.8428346
+            ],
+            [
+              121.5097706642,
+              38.8433489003
+            ]
+          ],
+          "basis": "Accepted direct subway passenger-platform-facing track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "frequency": "0",
+            "layer": "-2",
+            "maxspeed": "100",
+            "name": "大连地铁12号线",
+            "name:en": "Dalian Metro Line 12",
+            "operator": "大连交通集团",
+            "railway": "subway",
+            "tunnel": "yes",
+            "voltage": "1500"
+          }
+        },
+        {
+          "wayId": 1155357691,
+          "coordinates": [
+            [
+              121.5078969727,
+              38.8423029926
+            ],
+            [
+              121.5088442,
+              38.8428239
+            ],
+            [
+              121.5097807721,
+              38.8433376484
+            ]
+          ],
+          "basis": "Accepted direct subway passenger-platform-facing track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "0",
+            "layer": "-2",
+            "maxspeed": "100",
+            "name": "大连地铁12号线",
+            "name:en": "Dalian Metro Line 12",
+            "name:zh": "大连地铁12号线",
+            "railway": "subway",
+            "tunnel": "yes",
+            "voltage": "1500"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "河口",
+        "available": true,
+        "center": [
+          121.5088339647,
+          38.8428257836
+        ],
+        "platformCorners": [
+          [
+            121.5079486711,
+            38.8422454431
+          ],
+          [
+            121.509832259,
+            38.8432803343
+          ],
+          [
+            121.5097192583,
+            38.8434061242
+          ],
+          [
+            121.5078356704,
+            38.842371233
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.8182536064862714,
+          0.574857404468456
+        ],
+        "cross_unit_east_north": [
+          -0.574857404468456,
+          0.8182536064862714
+        ],
+        "axis_bearing_degrees": 54.910353,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -99.9255,
+          99.9255
+        ],
+        "platform_lateral_extent_m": [
+          -8.533,
+          8.533
+        ],
+        "lateral_extent_m": [
+          -9.5464,
+          9.9863
+        ],
+        "rail_ids": [
+          743717446,
+          1153000755,
+          1155282200,
+          1155357691
+        ],
+        "selection_basis": "Direct subway passenger-platform-facing tracks clipped to fixed original platformCorners longitudinal interval; surface tram and depot spurs excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 9006301319,
+          "accepted_platform_count": 2,
+          "subway_candidate_count": 8,
+          "valid_loop_count": 4,
+          "selected_way_count": 4,
+          "rejected_clipped_candidates": []
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed subway platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/1155282198",
+        "way/1155282199"
+      ],
+      "railWayIds": [
+        743717446,
+        1153000755,
+        1155282200,
+        1155357691
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.502844,38.836830,121.514844,38.848830",
+        "https://www.openstreetmap.org/node/9006301319",
+        "https://www.openstreetmap.org/way/1155282198",
+        "https://www.openstreetmap.org/way/1155282199",
+        "https://www.openstreetmap.org/way/743717446",
+        "https://www.openstreetmap.org/way/1153000755",
+        "https://www.openstreetmap.org/way/1155282200",
+        "https://www.openstreetmap.org/way/1155357691"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, tram, and depot spurs excluded.",
+        "Retained both closed underground subway island platform polygons (way/1155282198, way/1155282199) and all 4 direct platform-facing subway tracks (Line 12 ways 1155282200 & 1155357691 between the island platforms, and Line 1 cross-platform transfer ways 743717446 & 1153000755 along the outer faces); surface tram 202 tracks (219696048, 813827551) and depot spur tunnels (924714826, 1155314177) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer platform-facing tracks while keeping platform longitudinal ends unchanged; no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
     }
   },
   "pointStations": {
@@ -67989,6 +68245,86 @@
       "reviewedRailWayIds": [
         988778702,
         744470079
+      ]
+    },
+    "蔡大岭": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no subway platform area/centerline or platform arrival/departure siding loop mapped; only elevated station building (way/759338869, excluded as station building), two through Line 12 subway main tracks (way/759338875, way/1155357695), and adjacent depot yard tracks excluded.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.483535,38.844070,121.495535,38.856070",
+        "https://www.openstreetmap.org/node/9162046999",
+        "https://www.openstreetmap.org/way/759338869",
+        "https://www.openstreetmap.org/way/759338875",
+        "https://www.openstreetmap.org/way/1155357695"
+      ],
+      "reviewedRailWayIds": [
+        759338875,
+        1155357695
+      ]
+    },
+    "黄泥川": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no subway platform area/centerline or platform arrival/departure siding loop mapped; only elevated station building (way/759338879, excluded as station building) and two through Line 12 subway main tracks (way/759338878, way/1155357697).",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.437637,38.848789,121.449637,38.860789",
+        "https://www.openstreetmap.org/node/9162047001",
+        "https://www.openstreetmap.org/way/759338879",
+        "https://www.openstreetmap.org/way/759338878",
+        "https://www.openstreetmap.org/way/1155357697"
+      ],
+      "reviewedRailWayIds": [
+        759338878,
+        1155357697
+      ]
+    },
+    "龙王塘": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no subway platform area/centerline or platform arrival/departure siding loop mapped; only elevated station building (way/759338888, excluded as station building), two through Line 12 subway main tracks (way/759338885, way/1155357701), and an off-platform turnback siding (way/1155357702, >85m away) excluded.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.391998,38.828716,121.403998,38.840716",
+        "https://www.openstreetmap.org/node/9162046998",
+        "https://www.openstreetmap.org/way/759338888",
+        "https://www.openstreetmap.org/way/759338885",
+        "https://www.openstreetmap.org/way/1155357701"
+      ],
+      "reviewedRailWayIds": [
+        759338885,
+        1155357701
+      ]
+    },
+    "塔河湾": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no subway platform area/centerline or platform arrival/departure siding loop mapped; only elevated station building (way/759338881, excluded as station building), two through Line 12 subway main tracks (way/759420656, way/814415263), and an off-platform turnback siding (way/1155357686, >75m away) excluded.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.330167,38.816578,121.342167,38.828578",
+        "https://www.openstreetmap.org/node/9162047000",
+        "https://www.openstreetmap.org/way/759338881",
+        "https://www.openstreetmap.org/way/759420656",
+        "https://www.openstreetmap.org/way/814415263"
+      ],
+      "reviewedRailWayIds": [
+        759420656,
+        814415263
+      ]
+    },
+    "旅顺": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no subway platform area/centerline or platform arrival/departure siding loop mapped for Dalian Metro Line 12 Lüshun Station (node/9162046997); only elevated station building (way/759338889, excluded as station building), two through Line 12 subway main tracks (way/814415263, way/814415264), and off-platform turnback sidings (way/1155357712, way/1155357713) excluded. Unrelated national-rail freight spurs and historic Lüshun railway station (4 km south) excluded.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.241583,38.837081,121.253583,38.849081",
+        "https://www.openstreetmap.org/node/9162046997",
+        "https://www.openstreetmap.org/way/759338889",
+        "https://www.openstreetmap.org/way/814415263",
+        "https://www.openstreetmap.org/way/814415264"
+      ],
+      "reviewedRailWayIds": [
+        814415263,
+        814415264
       ]
     }
   },
