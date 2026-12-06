@@ -3,7 +3,7 @@
   "coordinateSystem": "WGS84",
   "coordinateMethod": "Public AMap station POI coordinates are GCJ-02. Catalog lon/lat uses an iterative inverse of the existing project transform; precision is approximate. The map generator replaces references with nearby actual WGS84 GNSS samples where available. Guang’anmen uses the WGS84 OpenStreetMap station node.",
   "stationScope": "全部展示区间起终点与沿途已建车站，包括不办客、暂停办客车站；不含线路所。京津现有记录已明确标记的永乐预留站作为命名位置保留，不扩展其他未来/未建站。",
-  "checkedOn": "2026-12-04",
+  "checkedOn": "2026-12-06",
   "stations": {
     "临清东": {
       "lon": 115.7568902,
@@ -2271,6 +2271,174 @@
       ],
       "coordinateMethod": "Public WGS84 OSM national-rail station node.",
       "osmStationNode": 7913022526
+    },
+    "金州": {
+      "lon": 121.7222117,
+      "lat": 39.0869543,
+      "sources": [
+        {
+          "title": "金州 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/1659133904"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 1659133904
+    },
+    "广宁寺": {
+      "lon": 121.842678,
+      "lat": 39.177957,
+      "sources": [
+        {
+          "title": "广宁寺 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/1659133903"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 1659133903
+    },
+    "登沙河": {
+      "lon": 122.063584,
+      "lat": 39.2209907,
+      "sources": [
+        {
+          "title": "登沙河 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/1659252249"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 1659252249
+    },
+    "杏树屯": {
+      "lon": 122.1503535,
+      "lat": 39.2632303,
+      "sources": [
+        {
+          "title": "杏树屯 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/1659252288"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 1659252288
+    },
+    "皮口": {
+      "lon": 122.3345891,
+      "lat": 39.4298034,
+      "sources": [
+        {
+          "title": "皮口 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/8934540859"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 8934540859
+    },
+    "城子坦": {
+      "lon": 122.472888,
+      "lat": 39.4940844,
+      "sources": [
+        {
+          "title": "城子坦 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/7934242278"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 7934242278
+    },
+    "花园口": {
+      "lon": 122.6090955,
+      "lat": 39.5509403,
+      "sources": [
+        {
+          "title": "花园口 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/7934261997"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 7934261997
+    },
+    "庄河北": {
+      "lon": 122.9310267,
+      "lat": 39.7266758,
+      "sources": [
+        {
+          "title": "庄河北 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/7934261996"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 7934261996
+    },
+    "青堆": {
+      "lon": 123.2217872,
+      "lat": 39.8420224,
+      "sources": [
+        {
+          "title": "青堆 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9166853510"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 9166853510
+    },
+    "大孤山": {
+      "lon": 123.579787,
+      "lat": 39.9342602,
+      "sources": [
+        {
+          "title": "大孤山 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9166853509"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 9166853509
+    },
+    "北井子": {
+      "lon": 123.8970414,
+      "lat": 39.8969544,
+      "sources": [
+        {
+          "title": "北井子 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9166853508"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 9166853508
+    },
+    "东港北": {
+      "lon": 124.1246778,
+      "lat": 39.9089585,
+      "sources": [
+        {
+          "title": "东港北 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/9166853507"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 9166853507
+    },
+    "丹东西": {
+      "lon": 124.2574914,
+      "lat": 39.9980972,
+      "sources": [
+        {
+          "title": "丹东西 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/4615408976"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 4615408976
+    },
+    "丹东": {
+      "lon": 124.3817595,
+      "lat": 40.1228859,
+      "sources": [
+        {
+          "title": "丹东 · OpenStreetMap 国铁车站节点",
+          "url": "https://www.openstreetmap.org/node/582810252"
+        }
+      ],
+      "coordinateMethod": "Public WGS84 OSM national-rail station node.",
+      "osmStationNode": 582810252
     }
   },
   "routes": {
@@ -2565,6 +2733,23 @@
       "金普",
       "大连北",
       "大连"
+    ],
+    "261206121433": [
+      "大连北",
+      "金州",
+      "广宁寺",
+      "登沙河",
+      "杏树屯",
+      "皮口",
+      "城子坦",
+      "花园口",
+      "庄河北",
+      "青堆",
+      "大孤山",
+      "北井子",
+      "东港北",
+      "丹东西",
+      "丹东"
     ]
   },
   "routeSources": {
@@ -2879,12 +3064,22 @@
         "title": "沈大高速线（哈大高速铁路） · OpenStreetMap 节点与轨道几何",
         "url": "https://www.openstreetmap.org/node/6179162407"
       }
+    ],
+    "261206121433": [
+      {
+        "title": "丹大快速铁路（丹大线） · OpenStreetMap 节点与轨道几何",
+        "url": "https://www.openstreetmap.org/node/582810252"
+      }
     ]
   },
   "sourceFiles": {
     "261115195437": [
       "gnss_log_2026_11_15_19_54_37.txt",
       "gnss_log_2026_11_15_20_49_19.txt"
+    ],
+    "261206121433": [
+      "gnss_log_2026_12_06_12_14_33.txt",
+      "gnss_log_2026_12_06_13_37_32.txt"
     ]
   }
 }

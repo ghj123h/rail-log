@@ -1,7 +1,7 @@
 {
   "version": 2,
   "coordinateSystem": "WGS84",
-  "checkedOn": "2026-12-04",
+  "checkedOn": "2026-12-06",
   "license": {
     "attribution": "© OpenStreetMap contributors",
     "license": "ODbL-1.0",
@@ -64319,6 +64319,3443 @@
         "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
       ],
       "checkedOn": "2026-12-04"
+    },
+    "金州": {
+      "center": [
+        121.7227000799,
+        39.0866069967
+      ],
+      "corners": [
+        [
+          121.7212696017,
+          39.0848806131
+        ],
+        [
+          121.7247753409,
+          39.0878748515
+        ],
+        [
+          121.7241305558,
+          39.088333382
+        ],
+        [
+          121.7206248165,
+          39.0853391436
+        ]
+      ],
+      "lengthM": 450.0,
+      "widthM": 75.522,
+      "platformCorners": [
+        [
+          121.7212183724,
+          39.0849170441
+        ],
+        [
+          121.7247241116,
+          39.0879112825
+        ],
+        [
+          121.7241817874,
+          39.0882969493
+        ],
+        [
+          121.7206760482,
+          39.0853027109
+        ]
+      ],
+      "platformLengthM": 450.0,
+      "platformWidthM": 63.521,
+      "arrivalTracks": [
+        {
+          "wayId": 153183996,
+          "coordinates": [
+            [
+              121.7209968333,
+              39.0850745888
+            ],
+            [
+              121.7225121,
+              39.0863415
+            ],
+            [
+              121.7236932,
+              39.0873289
+            ],
+            [
+              121.7238636,
+              39.0874714
+            ],
+            [
+              121.7245403154,
+              39.0880419868
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "120",
+            "name": "沈大线",
+            "name:en": "Shenyang-Dalian Railway",
+            "old_name": "哈大铁路",
+            "old_ref": "哈大线",
+            "railway": "rail",
+            "ref": "0231",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 153200559,
+          "coordinates": [
+            [
+              121.7207955717,
+              39.0852177133
+            ],
+            [
+              121.7222959,
+              39.086472
+            ],
+            [
+              121.7238346,
+              39.0877583
+            ],
+            [
+              121.7242321,
+              39.088105
+            ],
+            [
+              121.7243250958,
+              39.0881950374
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "120",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "ref": "3054",
+            "source": "bing",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 187816085,
+          "coordinates": [
+            [
+              121.7210829795,
+              39.085013327
+            ],
+            [
+              121.7212971,
+              39.0851929
+            ],
+            [
+              121.7221286,
+              39.0859236
+            ],
+            [
+              121.7225638,
+              39.0862931
+            ],
+            [
+              121.7237211,
+              39.0872417
+            ],
+            [
+              121.7239142,
+              39.0874207
+            ],
+            [
+              121.724102,
+              39.0875998
+            ],
+            [
+              121.7242528,
+              39.0877323
+            ],
+            [
+              121.7245708,
+              39.087986
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "railway": "rail",
+            "service": "yard",
+            "source": "Bing"
+          }
+        },
+        {
+          "wayId": 1426073048,
+          "coordinates": [
+            [
+              121.7243747438,
+              39.0881597308
+            ],
+            [
+              121.7242863,
+              39.0880739
+            ],
+            [
+              121.7238828,
+              39.0877223
+            ],
+            [
+              121.7223416,
+              39.0864345
+            ],
+            [
+              121.7208441131,
+              39.0851831937
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "120",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "ref": "3054",
+            "source": "bing",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1426073065,
+          "coordinates": [
+            [
+              121.7209438869,
+              39.0851122409
+            ],
+            [
+              121.7228877,
+              39.0867408
+            ],
+            [
+              121.7231291,
+              39.0869261
+            ],
+            [
+              121.7236932,
+              39.0873289
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "service": "siding"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "金州",
+        "available": true,
+        "center": [
+          121.7227000799,
+          39.0866069967
+        ],
+        "platformCorners": [
+          [
+            121.7212183724,
+            39.0849170441
+          ],
+          [
+            121.7247241116,
+            39.0879112825
+          ],
+          [
+            121.7241817874,
+            39.0882969493
+          ],
+          [
+            121.7206760482,
+            39.0853027109
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.6740422338431513,
+          0.7386928096277467
+        ],
+        "cross_unit_east_north": [
+          -0.7386928096277467,
+          0.6740422338431513
+        ],
+        "axis_bearing_degrees": 42.379818,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.0,
+          225.0
+        ],
+        "platform_lateral_extent_m": [
+          -31.7603,
+          31.7603
+        ],
+        "lateral_extent_m": [
+          -17.7607,
+          17.7609
+        ],
+        "rail_ids": [
+          153183996,
+          153200559,
+          187816085,
+          1426073048,
+          1426073065
+        ],
+        "selection_basis": "Verified passenger arrival/departure tracks clipped to fixed station longitudinal interval.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 1659133904,
+          "accepted_platform_count": 0,
+          "national_rail_candidate_count": 79,
+          "valid_loop_count": 5,
+          "selected_way_count": 5,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 153200526,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "maxspeed": "120",
+                "name": "沈大线",
+                "name:en": "Shenyang-Dalian Railway",
+                "old_name": "哈大铁路",
+                "old_ref": "哈大线",
+                "railway": "rail",
+                "ref": "0231",
+                "source": "bing;Bing",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 187813049,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 187816077,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 187816087,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 187826845,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 187826849,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 187826874,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207440,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207442,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207445,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207447,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207449,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207450,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207452,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            },
+            {
+              "way_id": 188207453,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard",
+                "source": "Bing"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": true,
+      "quality": "low_confidence_station_node_projection_fallback",
+      "centerMethod": "OSM railway=station node projected onto nearby national-rail axis; authorized 450m default length and 12m+2m outer-track lateral margin applied. Lower-confidence longitudinal fallback. No GNSS used.",
+      "osmPlatforms": [],
+      "railWayIds": [
+        153183996,
+        153200559,
+        187816085,
+        1426073048,
+        1426073065
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.710212,39.074954,121.734212,39.098954",
+        "https://www.openstreetmap.org/node/1659133904",
+        "https://www.openstreetmap.org/way/153183996",
+        "https://www.openstreetmap.org/way/153200559",
+        "https://www.openstreetmap.org/way/187816085",
+        "https://www.openstreetmap.org/way/1426073048",
+        "https://www.openstreetmap.org/way/1426073065"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "No mapped platform geometry in OSM; estimated via station-node projection fallback (node/1659133904, adjacent to station building way/153200558) across the 5 parallel passenger-yard tracks (丹大线 153200559 & 1426073048, service=siding 1426073065, 沈大线 153183996, and parallel through track 187816085) with authorized 450m default length and 12m+2m outer-track lateral margin; western freight/marshalling yard (d < -80m) and eastern industrial spurs excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06",
+      "defaultsUsed": {
+        "platformLengthM": 450.0,
+        "platformWidthM": 12.0,
+        "trackToPlatformEdgeClearanceM": 2.0
+      }
+    },
+    "登沙河": {
+      "center": [
+        122.0636127512,
+        39.2207125735
+      ],
+      "corners": [
+        [
+          122.0610518179,
+          39.2202003496
+        ],
+        [
+          122.0662460019,
+          39.2205252282
+        ],
+        [
+          122.0661736845,
+          39.2212247973
+        ],
+        [
+          122.0609795005,
+          39.2208999187
+        ]
+      ],
+      "lengthM": 450.0,
+      "widthM": 77.917,
+      "platformCorners": [
+        [
+          122.061046249,
+          39.2202542209
+        ],
+        [
+          122.066240433,
+          39.2205790995
+        ],
+        [
+          122.0661792534,
+          39.2211709261
+        ],
+        [
+          122.0609850694,
+          39.2208460475
+        ]
+      ],
+      "platformLengthM": 450.0,
+      "platformWidthM": 65.916,
+      "arrivalTracks": [
+        {
+          "wayId": 1169730840,
+          "coordinates": [
+            [
+              122.0661973339,
+              39.220996023
+            ],
+            [
+              122.0661112,
+              39.2209907
+            ],
+            [
+              122.0610038866,
+              39.2206640171
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1169730841,
+          "coordinates": [
+            [
+              122.0609980632,
+              39.2207203501
+            ],
+            [
+              122.0661206,
+              39.2210385
+            ],
+            [
+              122.0661924798,
+              39.2210429795
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1169730842,
+          "coordinates": [
+            [
+              122.0662145058,
+              39.2208299088
+            ],
+            [
+              122.0610205233,
+              39.2205030811
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        },
+        {
+          "wayId": 1169730849,
+          "coordinates": [
+            [
+              122.0610332276,
+              39.2203801841
+            ],
+            [
+              122.0662131,
+              39.2207039
+            ],
+            [
+              122.0662274378,
+              39.2207048105
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "electrified": "contact_line",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "usage": "main"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "登沙河",
+        "available": true,
+        "center": [
+          122.0636127512,
+          39.2207125735
+        ],
+        "platformCorners": [
+          [
+            122.061046249,
+            39.2202542209
+          ],
+          [
+            122.066240433,
+            39.2205790995
+          ],
+          [
+            122.0661792534,
+            39.2211709261
+          ],
+          [
+            122.0609850694,
+            39.2208460475
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.9967827379028115,
+          0.0801509414727927
+        ],
+        "cross_unit_east_north": [
+          -0.0801509414727927,
+          0.9967827379028115
+        ],
+        "axis_bearing_degrees": 85.402758,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.0,
+          225.0
+        ],
+        "platform_lateral_extent_m": [
+          -32.9582,
+          32.9582
+        ],
+        "lateral_extent_m": [
+          -18.9583,
+          18.9583
+        ],
+        "rail_ids": [
+          1169730840,
+          1169730841,
+          1169730842,
+          1169730849
+        ],
+        "selection_basis": "Verified passenger arrival/departure tracks clipped to fixed station longitudinal interval.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 1659252249,
+          "accepted_platform_count": 0,
+          "national_rail_candidate_count": 23,
+          "valid_loop_count": 4,
+          "selected_way_count": 4,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 987112240,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 1169730827,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": true,
+      "quality": "low_confidence_station_node_projection_fallback",
+      "centerMethod": "OSM railway=station node projected onto nearby national-rail axis; authorized 450m default length and 12m+2m outer-track lateral margin applied. Lower-confidence longitudinal fallback. No GNSS used.",
+      "osmPlatforms": [],
+      "railWayIds": [
+        1169730840,
+        1169730841,
+        1169730842,
+        1169730849
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.051584,39.208991,122.075584,39.232991",
+        "https://www.openstreetmap.org/node/1659252249",
+        "https://www.openstreetmap.org/way/1169730840",
+        "https://www.openstreetmap.org/way/1169730841",
+        "https://www.openstreetmap.org/way/1169730842",
+        "https://www.openstreetmap.org/way/1169730849"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "No mapped platform geometry in OSM; 4 two-ended arrival/departure loops (way/1169730849, 1169730842, 1169730840, 1169730841; tagged usage=main in OSM but branching and rejoining the central 丹大线 through pair) have asymmetric turnout spans (midpoint spread 184.1m > 100m), so station-node projection fallback (node/1659252249) with authorized 450m default length and 12m+2m outer-track lateral margin is used; central 丹大线 through mains (1169730827, 987112240) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06",
+      "defaultsUsed": {
+        "platformLengthM": 450.0,
+        "platformWidthM": 12.0,
+        "trackToPlatformEdgeClearanceM": 2.0
+      }
+    },
+    "城子坦": {
+      "center": [
+        122.4724619216,
+        39.493730054
+      ],
+      "corners": [
+        [
+          122.4703579795,
+          39.4924855316
+        ],
+        [
+          122.474954017,
+          39.4944213699
+        ],
+        [
+          122.4745658637,
+          39.4949745764
+        ],
+        [
+          122.4699698262,
+          39.4930387381
+        ]
+      ],
+      "lengthM": 450.0,
+      "widthM": 69.909,
+      "platformCorners": [
+        [
+          122.4703246685,
+          39.4925330075
+        ],
+        [
+          122.4749207059,
+          39.4944688458
+        ],
+        [
+          122.4745991747,
+          39.4949271005
+        ],
+        [
+          122.4700031373,
+          39.4929912622
+        ]
+      ],
+      "platformLengthM": 450.0,
+      "platformWidthM": 57.91,
+      "arrivalTracks": [
+        {
+          "wayId": 851752323,
+          "coordinates": [
+            [
+              122.4747879866,
+              39.494658001
+            ],
+            [
+              122.4701949486,
+              39.4927178876
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "gauge": "1435",
+            "name": "城庄联络线",
+            "railway": "rail",
+            "ref": "1229",
+            "usage": "branch"
+          }
+        },
+        {
+          "wayId": 1301614828,
+          "coordinates": [
+            [
+              122.4748328133,
+              39.4945941128
+            ],
+            [
+              122.4702469338,
+              39.4926437969
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 1301614829,
+          "coordinates": [
+            [
+              122.4746769094,
+              39.4948163111
+            ],
+            [
+              122.4700902524,
+              39.4928671034
+            ]
+          ],
+          "basis": "Verified passenger arrival/departure track in station cross-section; clipped to fixed 450m longitudinal interval.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "service": "siding"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "城子坦",
+        "available": true,
+        "center": [
+          122.4724619216,
+          39.493730054
+        ],
+        "platformCorners": [
+          [
+            122.4703246685,
+            39.4925330075
+          ],
+          [
+            122.4749207059,
+            39.4944688458
+          ],
+          [
+            122.4745991747,
+            39.4949271005
+          ],
+          [
+            122.4700031373,
+            39.4929912622
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.8785697943283475,
+          0.477613982724381
+        ],
+        "cross_unit_east_north": [
+          -0.477613982724381,
+          0.8785697943283475
+        ],
+        "axis_bearing_degrees": 61.470317,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.0,
+          225.0
+        ],
+        "platform_lateral_extent_m": [
+          -28.9548,
+          28.9548
+        ],
+        "lateral_extent_m": [
+          -14.9544,
+          14.9544
+        ],
+        "rail_ids": [
+          851752323,
+          1301614828,
+          1301614829
+        ],
+        "selection_basis": "Verified passenger arrival/departure tracks clipped to fixed station longitudinal interval.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 7934242278,
+          "accepted_platform_count": 0,
+          "national_rail_candidate_count": 17,
+          "valid_loop_count": 2,
+          "selected_way_count": 3,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 1298866709,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            },
+            {
+              "way_id": 1298866710,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            },
+            {
+              "way_id": 1301614826,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail"
+              }
+            },
+            {
+              "way_id": 1316677037,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "no",
+                "gauge": "1435",
+                "name": "金城线",
+                "name:en": "Jinzhou-chengzitan Line",
+                "railway": "rail",
+                "ref": "0245",
+                "usage": "main"
+              }
+            },
+            {
+              "way_id": 1316677039,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": true,
+      "quality": "estimated_from_two_ended_arrival_loops",
+      "centerMethod": "Midpoint of 2 symmetric two-ended arrival/departure loops (loop midpoint spread 4.3m <= 100m, s_offset=-51.0m from OSM station node); authorized 450m default length and 12m+2m outer-track lateral margin applied. No GNSS used.",
+      "osmPlatforms": [],
+      "railWayIds": [
+        851752323,
+        1301614828,
+        1301614829
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.460888,39.482084,122.484888,39.506084",
+        "https://www.openstreetmap.org/node/7934242278",
+        "https://www.openstreetmap.org/way/851752323",
+        "https://www.openstreetmap.org/way/1301614828",
+        "https://www.openstreetmap.org/way/1301614829"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "No mapped platform geometry in OSM; estimated from 2 symmetric two-ended arrival/departure loops (way/1301614828, way/1301614829; loop midpoint spread 4.3m <= 100m) plus 城庄联络线 branch track (way/851752323) in the 5-track 丹大线 station cross-section, with authorized 450m default length and 12m+2m outer-track lateral margin; central 丹大线 mains and distant 金城线 freight corridor (way/1316677037) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06",
+      "defaultsUsed": {
+        "platformLengthM": 450.0,
+        "platformWidthM": 12.0,
+        "trackToPlatformEdgeClearanceM": 2.0
+      }
+    },
+    "花园口": {
+      "center": [
+        122.6099297888,
+        39.5513880806
+      ],
+      "corners": [
+        [
+          122.6081509584,
+          39.5498745066
+        ],
+        [
+          122.6121500008,
+          39.5524985236
+        ],
+        [
+          122.611601421,
+          39.5529995629
+        ],
+        [
+          122.6076023786,
+          39.5503755459
+        ]
+      ],
+      "lengthM": 450.575,
+      "widthM": 72.922,
+      "platformCorners": [
+        [
+          122.6080860576,
+          39.549933783
+        ],
+        [
+          122.6120851,
+          39.5525578
+        ],
+        [
+          122.61177352,
+          39.5528423782
+        ],
+        [
+          122.6077744776,
+          39.5502183612
+        ]
+      ],
+      "platformLengthM": 450.575,
+      "platformWidthM": 41.418,
+      "arrivalTracks": [
+        {
+          "wayId": 1524787489,
+          "coordinates": [
+            [
+              122.6078660208,
+              39.5501347512
+            ],
+            [
+              122.6118612391,
+              39.552762261
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "railway": "rail",
+            "service": "yard"
+          }
+        },
+        {
+          "wayId": 1524787490,
+          "coordinates": [
+            [
+              122.6119966204,
+              39.5526386119
+            ],
+            [
+              122.6080005027,
+              39.5500119236
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "railway": "rail",
+            "service": "yard"
+          }
+        },
+        {
+          "wayId": 1524787491,
+          "coordinates": [
+            [
+              122.6117530462,
+              39.5528610777
+            ],
+            [
+              122.6077528343,
+              39.5502381289
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "railway": "rail",
+            "service": "yard"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "花园口",
+        "available": true,
+        "center": [
+          122.6099297888,
+          39.5513880806
+        ],
+        "platformCorners": [
+          [
+            122.6080860576,
+            39.549933783
+          ],
+          [
+            122.6120851,
+            39.5525578
+          ],
+          [
+            122.61177352,
+            39.5528423782
+          ],
+          [
+            122.6077744776,
+            39.5502183612
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.7628432292774227,
+          0.6465834884572863
+        ],
+        "cross_unit_east_north": [
+          -0.6465834884572863,
+          0.7628432292774227
+        ],
+        "axis_bearing_degrees": 49.715496,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.2874,
+          225.2874
+        ],
+        "platform_lateral_extent_m": [
+          -20.7091,
+          20.7091
+        ],
+        "lateral_extent_m": [
+          -9.3363,
+          23.5861
+        ],
+        "rail_ids": [
+          1524787489,
+          1524787490,
+          1524787491
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 7934261997,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 10,
+          "valid_loop_count": 3,
+          "selected_way_count": 3,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 153213945,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "no",
+                "gauge": "1435",
+                "name": "城庄线",
+                "name:en": "Chengzhuang Line",
+                "name:zh": "城庄线",
+                "operator": "庄河地方铁路",
+                "railway": "rail",
+                "ref": "0297",
+                "usage": "branch"
+              }
+            },
+            {
+              "way_id": 712458318,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "layer": "1",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 991087536,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "layer": "1",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 1524786567,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 1524786568,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 1524787492,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 1524787493,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "railway": "rail",
+                "service": "yard"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/1524787494",
+        "way/1524787495"
+      ],
+      "railWayIds": [
+        1524787489,
+        1524787490,
+        1524787491
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.597095,39.538940,122.621095,39.562940",
+        "https://www.openstreetmap.org/node/7934261997",
+        "https://www.openstreetmap.org/way/1524787494",
+        "https://www.openstreetmap.org/way/1524787495",
+        "https://www.openstreetmap.org/way/1524787489",
+        "https://www.openstreetmap.org/way/1524787490",
+        "https://www.openstreetmap.org/way/1524787491"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail platform polygons (way/1524787494 side platform, way/1524787495 island platform) and all 3 direct platform-facing arrival/departure tracks (tagged service=yard in OSM but parallel along both platform faces); central non-platform 丹大线 through mains (991087536, 712458318), outer yard leads (1524787492, 1524787493), and distant 城庄线 corridor excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "庄河北": {
+      "center": [
+        122.931278703,
+        39.7263983214
+      ],
+      "corners": [
+        [
+          122.9297456465,
+          39.7246943926
+        ],
+        [
+          122.9336657971,
+          39.7273507708
+        ],
+        [
+          122.9329280575,
+          39.727999918
+        ],
+        [
+          122.9290079069,
+          39.7253435398
+        ]
+      ],
+      "lengthM": 447.15,
+      "widthM": 95.891,
+      "platformCorners": [
+        [
+          122.9295589555,
+          39.7248586647
+        ],
+        [
+          122.933479106,
+          39.7275150428
+        ],
+        [
+          122.9329984505,
+          39.7279379781
+        ],
+        [
+          122.9290783,
+          39.7252816
+        ]
+      ],
+      "platformLengthM": 447.15,
+      "platformWidthM": 62.476,
+      "arrivalTracks": [
+        {
+          "wayId": 911719979,
+          "coordinates": [
+            [
+              122.9292166924,
+              39.7251598266
+            ],
+            [
+              122.9331284259,
+              39.727823611
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "80",
+            "railway": "rail",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 991087500,
+          "coordinates": [
+            [
+              122.9293410843,
+              39.7250503725
+            ],
+            [
+              122.9296416,
+              39.7252539
+            ],
+            [
+              122.9332390634,
+              39.7277262596
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "80",
+            "railway": "rail",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 991087505,
+          "coordinates": [
+            [
+              122.9333815474,
+              39.727600886
+            ],
+            [
+              122.9294622079,
+              39.7249437941
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "80",
+            "railway": "rail",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 991087506,
+          "coordinates": [
+            [
+              122.9295901303,
+              39.7248312334
+            ],
+            [
+              122.9309945,
+              39.7257803
+            ],
+            [
+              122.9332939,
+              39.7273401
+            ],
+            [
+              122.9335004346,
+              39.7274962755
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "80",
+            "railway": "rail",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1529927631,
+          "coordinates": [
+            [
+              122.9330819272,
+              39.7278645259
+            ],
+            [
+              122.9291723811,
+              39.7251988167
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "80",
+            "railway": "rail",
+            "service": "siding",
+            "voltage": "25000"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "庄河北",
+        "available": true,
+        "center": [
+          122.931278703,
+          39.7263983214
+        ],
+        "platformCorners": [
+          [
+            122.9295589555,
+            39.7248586647
+          ],
+          [
+            122.933479106,
+            39.7275150428
+          ],
+          [
+            122.9329984505,
+            39.7279379781
+          ],
+          [
+            122.9290783,
+            39.7252816
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.751624828223027,
+          0.6595908713730847
+        ],
+        "cross_unit_east_north": [
+          -0.6595908713730847,
+          0.751624828223027
+        ],
+        "axis_bearing_degrees": 48.731322,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -223.575,
+          223.575
+        ],
+        "platform_lateral_extent_m": [
+          -31.2378,
+          31.2378
+        ],
+        "lateral_extent_m": [
+          -35.504,
+          20.3875
+        ],
+        "rail_ids": [
+          911719979,
+          991087500,
+          991087505,
+          991087506,
+          1529927631
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 7934261996,
+          "accepted_platform_count": 3,
+          "national_rail_candidate_count": 19,
+          "valid_loop_count": 5,
+          "selected_way_count": 5,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 744470527,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 890095174,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            },
+            {
+              "way_id": 890095175,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            },
+            {
+              "way_id": 890095176,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            },
+            {
+              "way_id": 991087499,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 991087504,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "highspeed": "yes",
+                "railway": "rail",
+                "service": "siding"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 3 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/1147754656",
+        "way/1147754655",
+        "way/1147754654"
+      ],
+      "railWayIds": [
+        911719979,
+        991087500,
+        991087505,
+        991087506,
+        1529927631
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.919027,39.714676,122.943027,39.738676",
+        "https://www.openstreetmap.org/node/7934261996",
+        "https://www.openstreetmap.org/way/1147754656",
+        "https://www.openstreetmap.org/way/1147754655",
+        "https://www.openstreetmap.org/way/1147754654",
+        "https://www.openstreetmap.org/way/911719979",
+        "https://www.openstreetmap.org/way/991087500",
+        "https://www.openstreetmap.org/way/991087505",
+        "https://www.openstreetmap.org/way/991087506",
+        "https://www.openstreetmap.org/way/1529927631"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained all 3 closed national-rail platform polygons (4 bus=yes platforms 911719981–911719984 excluded) and all 5 direct platform-facing passenger arrival/departure sidings; central non-platform 丹大线 through mains (991087499, 744470527) and northwest non-platform storage/maintenance sidings (890095174–890095176, 991087504, 991087507, 991087508) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "大孤山": {
+      "center": [
+        123.5804110948,
+        39.9340024506
+      ],
+      "corners": [
+        [
+          123.5829027608,
+          39.9347381086
+        ],
+        [
+          123.5777532821,
+          39.9338176278
+        ],
+        [
+          123.5779622434,
+          39.9331248471
+        ],
+        [
+          123.5831117221,
+          39.9340453279
+        ]
+      ],
+      "lengthM": 451.867,
+      "widthM": 78.968,
+      "platformCorners": [
+        [
+          123.5778986149,
+          39.9333357983
+        ],
+        [
+          123.5830480935,
+          39.9342562791
+        ],
+        [
+          123.5829235747,
+          39.9346691029
+        ],
+        [
+          123.5777740961,
+          39.9337486221
+        ]
+      ],
+      "platformLengthM": 451.867,
+      "platformWidthM": 47.057,
+      "arrivalTracks": [
+        {
+          "wayId": 988323616,
+          "coordinates": [
+            [
+              123.577806205,
+              39.9336421697
+            ],
+            [
+              123.579301,
+              39.9339056
+            ],
+            [
+              123.5829563843,
+              39.9345603276
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        },
+        {
+          "wayId": 988323623,
+          "coordinates": [
+            [
+              123.583017327,
+              39.9343582809
+            ],
+            [
+              123.5828972,
+              39.9343364
+            ],
+            [
+              123.5788854,
+              39.933614
+            ],
+            [
+              123.5778681099,
+              39.9334369329
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        },
+        {
+          "wayId": 988323624,
+          "coordinates": [
+            [
+              123.5779056639,
+              39.9333124283
+            ],
+            [
+              123.5786768,
+              39.9334458
+            ],
+            [
+              123.5808838,
+              39.933832
+            ],
+            [
+              123.583056601,
+              39.9342280739
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "大孤山",
+        "available": true,
+        "center": [
+          123.5804110948,
+          39.9340024506
+        ],
+        "platformCorners": [
+          [
+            123.5778986149,
+            39.9333357983
+          ],
+          [
+            123.5830480935,
+            39.9342562791
+          ],
+          [
+            123.5829235747,
+            39.9346691029
+          ],
+          [
+            123.5777740961,
+            39.9337486221
+          ]
+        ],
+        "axis_unit_east_north": [
+          -0.9740851085815431,
+          -0.2261817880371527
+        ],
+        "cross_unit_east_north": [
+          0.2261817880371527,
+          -0.9740851085815431
+        ],
+        "axis_bearing_degrees": 76.927619,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.9335,
+          225.9335
+        ],
+        "platform_lateral_extent_m": [
+          -23.5283,
+          23.5283
+        ],
+        "lateral_extent_m": [
+          -11.3941,
+          27.5741
+        ],
+        "rail_ids": [
+          988323616,
+          988323623,
+          988323624
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 9166853509,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 12,
+          "valid_loop_count": 3,
+          "selected_way_count": 3,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 744470053,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 988323618,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 988323626,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "railway": "rail",
+                "service": "siding"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/988323631",
+        "way/988323625"
+      ],
+      "railWayIds": [
+        988323616,
+        988323623,
+        988323624
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=123.567787,39.922260,123.591787,39.946260",
+        "https://www.openstreetmap.org/node/9166853509",
+        "https://www.openstreetmap.org/way/988323631",
+        "https://www.openstreetmap.org/way/988323625",
+        "https://www.openstreetmap.org/way/988323616",
+        "https://www.openstreetmap.org/way/988323623",
+        "https://www.openstreetmap.org/way/988323624"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail platform polygons (way/988323631 island platform, way/988323625 side platform) and all 3 direct platform-facing arrival/departure loops; central non-platform 丹大线 through mains (988323618, 744470053) and outer non-platform siding (988323626) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "北井子": {
+      "center": [
+        123.8970400958,
+        39.897204979
+      ],
+      "corners": [
+        [
+          123.8943882865,
+          39.8973257734
+        ],
+        [
+          123.8995533658,
+          39.8965423215
+        ],
+        [
+          123.8996892156,
+          39.8970736653
+        ],
+        [
+          123.8945241363,
+          39.8978571172
+        ]
+      ],
+      "lengthM": 450.211,
+      "widthM": 60.13,
+      "platformCorners": [
+        [
+          123.8944165955,
+          39.8974364973
+        ],
+        [
+          123.8995816748,
+          39.8966530454
+        ],
+        [
+          123.8996635961,
+          39.8969734607
+        ],
+        [
+          123.8944985168,
+          39.8977569126
+        ]
+      ],
+      "platformLengthM": 450.211,
+      "platformWidthM": 36.26,
+      "arrivalTracks": [
+        {
+          "wayId": 988323565,
+          "coordinates": [
+            [
+              123.894434745,
+              39.8975074846
+            ],
+            [
+              123.8950425,
+              39.8974167
+            ],
+            [
+              123.8995985515,
+              39.8967190543
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        },
+        {
+          "wayId": 988323567,
+          "coordinates": [
+            [
+              123.8996429872,
+              39.8968928541
+            ],
+            [
+              123.8969854,
+              39.8973002
+            ],
+            [
+              123.8944738115,
+              39.8976602837
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "北井子",
+        "available": true,
+        "center": [
+          123.8970400958,
+          39.897204979
+        ],
+        "platformCorners": [
+          [
+            123.8944165955,
+            39.8974364973
+          ],
+          [
+            123.8995816748,
+            39.8966530454
+          ],
+          [
+            123.8996635961,
+            39.8969734607
+          ],
+          [
+            123.8944985168,
+            39.8977569126
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.9811558658358168,
+          -0.19321792602129
+        ],
+        "cross_unit_east_north": [
+          0.19321792602129,
+          0.9811558658358168
+        ],
+        "axis_bearing_degrees": 101.140639,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.1053,
+          225.1053
+        ],
+        "platform_lateral_extent_m": [
+          -18.1299,
+          18.1299
+        ],
+        "lateral_extent_m": [
+          -10.66,
+          9.4696
+        ],
+        "rail_ids": [
+          988323565,
+          988323567
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 9166853508,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 12,
+          "valid_loop_count": 2,
+          "selected_way_count": 2,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 988778670,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 988778672,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/988323570",
+        "way/988323568"
+      ],
+      "railWayIds": [
+        988323565,
+        988323567
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=123.885041,39.884954,123.909041,39.908954",
+        "https://www.openstreetmap.org/node/9166853508",
+        "https://www.openstreetmap.org/way/988323570",
+        "https://www.openstreetmap.org/way/988323568",
+        "https://www.openstreetmap.org/way/988323565",
+        "https://www.openstreetmap.org/way/988323567"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail side platform polygons (way/988323570, way/988323568) and both direct platform-facing HSR arrival/departure loops; central non-platform 丹大线 through mains (988778670, 988778672) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "东港北": {
+      "center": [
+        124.1246805996,
+        39.9093014592
+      ],
+      "corners": [
+        [
+          124.1272197281,
+          39.9099028952
+        ],
+        [
+          124.1220258449,
+          39.9092268621
+        ],
+        [
+          124.122139555,
+          39.9087087537
+        ],
+        [
+          124.1273334382,
+          39.9093847868
+        ]
+      ],
+      "lengthM": 450.411,
+      "widthM": 58.343,
+      "platformCorners": [
+        [
+          124.1221211592,
+          39.9087925725
+        ],
+        [
+          124.1273150423,
+          39.9094686056
+        ],
+        [
+          124.12724004,
+          39.9098103459
+        ],
+        [
+          124.1220461569,
+          39.9091343128
+        ]
+      ],
+      "platformLengthM": 450.411,
+      "platformWidthM": 38.483,
+      "arrivalTracks": [
+        {
+          "wayId": 984226565,
+          "coordinates": [
+            [
+              124.1220667956,
+              39.9090402748
+            ],
+            [
+              124.1223205,
+              39.9090717
+            ],
+            [
+              124.1241596,
+              39.909316
+            ],
+            [
+              124.1256454,
+              39.9095153
+            ],
+            [
+              124.1272594714,
+              39.9097218085
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "embankment": "yes",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "railway:track_ref": "3"
+          }
+        },
+        {
+          "wayId": 984226571,
+          "coordinates": [
+            [
+              124.1272944583,
+              39.9095623947
+            ],
+            [
+              124.1220987454,
+              39.9088946986
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "embankment": "yes",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "railway": "rail",
+            "railway:track_ref": "4"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "东港北",
+        "available": true,
+        "center": [
+          124.1246805996,
+          39.9093014592
+        ],
+        "platformCorners": [
+          [
+            124.1221211592,
+            39.9087925725
+          ],
+          [
+            124.1273150423,
+            39.9094686056
+          ],
+          [
+            124.12724004,
+            39.9098103459
+          ],
+          [
+            124.1220461569,
+            39.9091343128
+          ]
+        ],
+        "axis_unit_east_north": [
+          -0.9860157465754428,
+          -0.1666521752191437
+        ],
+        "cross_unit_east_north": [
+          0.1666521752191437,
+          -0.9860157465754428
+        ],
+        "axis_bearing_degrees": 80.406774,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -225.2053,
+          225.2053
+        ],
+        "platform_lateral_extent_m": [
+          -19.2413,
+          19.2413
+        ],
+        "lateral_extent_m": [
+          -9.663,
+          8.6799
+        ],
+        "rail_ids": [
+          984226565,
+          984226571
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 9166853507,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 23,
+          "valid_loop_count": 2,
+          "selected_way_count": 2,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 984226552,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "embankment": "yes",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "railway:track_ref": "II",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 988323514,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "embankment": "yes",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "railway:track_ref": "I",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/984226572",
+        "way/984226573"
+      ],
+      "railWayIds": [
+        984226565,
+        984226571
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=124.112678,39.896958,124.136678,39.920958",
+        "https://www.openstreetmap.org/node/9166853507",
+        "https://www.openstreetmap.org/way/984226572",
+        "https://www.openstreetmap.org/way/984226573",
+        "https://www.openstreetmap.org/way/984226565",
+        "https://www.openstreetmap.org/way/984226571"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail side platform polygons (way/984226572 1站台, way/984226573 2站台) and both direct platform-facing HSR arrival/departure loops; central non-platform 丹大线 through mains (984226552, 988323514) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "丹东西": {
+      "center": [
+        124.2570891541,
+        39.9986491957
+      ],
+      "corners": [
+        [
+          124.2567200521,
+          39.9966394372
+        ],
+        [
+          124.2581210382,
+          40.0005173216
+        ],
+        [
+          124.2574564012,
+          40.0006593506
+        ],
+        [
+          124.2560554151,
+          39.9967814662
+        ]
+      ],
+      "lengthM": 446.891,
+      "widthM": 58.907,
+      "platformCorners": [
+        [
+          124.2566295216,
+          39.996658783
+        ],
+        [
+          124.2580305077,
+          40.0005366674
+        ],
+        [
+          124.2575487866,
+          40.0006396084
+        ],
+        [
+          124.2561478005,
+          39.996761724
+        ]
+      ],
+      "platformLengthM": 446.891,
+      "platformWidthM": 42.695,
+      "arrivalTracks": [
+        {
+          "wayId": 964899242,
+          "coordinates": [
+            [
+              124.2562896517,
+              39.9967314112
+            ],
+            [
+              124.2566671,
+              39.9977362
+            ],
+            [
+              124.2576820568,
+              40.0006111293
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        },
+        {
+          "wayId": 964899246,
+          "coordinates": [
+            [
+              124.2578953826,
+              40.0005655429
+            ],
+            [
+              124.2574534,
+              39.9994423
+            ],
+            [
+              124.2568593,
+              39.9977917
+            ],
+            [
+              124.2564505395,
+              39.9966970304
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "highspeed": "yes",
+            "railway": "rail"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "丹东西",
+        "available": true,
+        "center": [
+          124.2570891541,
+          39.9986491957
+        ],
+        "platformCorners": [
+          [
+            124.2566295216,
+            39.996658783
+          ],
+          [
+            124.2580305077,
+            40.0005366674
+          ],
+          [
+            124.2575487866,
+            40.0006396084
+          ],
+          [
+            124.2561478005,
+            39.996761724
+          ]
+        ],
+        "axis_unit_east_north": [
+          0.2677115521861907,
+          0.9634991047354743
+        ],
+        "cross_unit_east_north": [
+          -0.9634991047354743,
+          0.2677115521861907
+        ],
+        "axis_bearing_degrees": 15.528136,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -223.4457,
+          223.4457
+        ],
+        "platform_lateral_extent_m": [
+          -21.3476,
+          21.3476
+        ],
+        "lateral_extent_m": [
+          -9.3714,
+          9.5358
+        ],
+        "rail_ids": [
+          964899242,
+          964899246
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 4615408976,
+          "accepted_platform_count": 2,
+          "national_rail_candidate_count": 6,
+          "valid_loop_count": 2,
+          "selected_way_count": 2,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 153566361,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "alt_name:zh-Hant": "丹大城際鐵路",
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "source": "bing",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            },
+            {
+              "way_id": 964899243,
+              "reason": "Non-platform central through main or unrelated corridor outside passenger platform faces.",
+              "tags": {
+                "electrified": "contact_line",
+                "frequency": "50",
+                "gauge": "1435",
+                "highspeed": "yes",
+                "maxspeed": "200",
+                "name": "丹大线",
+                "name:zh": "丹大线",
+                "name:zh-Hans": "丹大线",
+                "name:zh-Hant": "丹大線",
+                "railway": "rail",
+                "railway:ctcs": "2",
+                "ref": "3054",
+                "start_date": "2015-12-17",
+                "usage": "main",
+                "voltage": "25000"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 2 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/964899247",
+        "way/964899248"
+      ],
+      "railWayIds": [
+        964899242,
+        964899246
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=124.245491,39.986097,124.269491,40.010097",
+        "https://www.openstreetmap.org/node/4615408976",
+        "https://www.openstreetmap.org/way/964899247",
+        "https://www.openstreetmap.org/way/964899248",
+        "https://www.openstreetmap.org/way/964899242",
+        "https://www.openstreetmap.org/way/964899246"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained both closed national-rail side platform polygons (way/964899247, way/964899248) and both direct platform-facing HSR arrival/departure loops; central non-platform 丹大线 through mains (964899243, 153566361) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
+    },
+    "丹东": {
+      "center": [
+        124.3822271826,
+        40.1218125976
+      ],
+      "corners": [
+        [
+          124.385011739,
+          40.1205210535
+        ],
+        [
+          124.380271236,
+          40.1238083577
+        ],
+        [
+          124.379259045,
+          40.1229481204
+        ],
+        [
+          124.383999548,
+          40.1196608162
+        ]
+      ],
+      "lengthM": 544.539,
+      "widthM": 128.717,
+      "platformCorners": [
+        [
+          124.3794426262,
+          40.1231041417
+        ],
+        [
+          124.3841831292,
+          40.1198168375
+        ],
+        [
+          124.385011739,
+          40.1205210535
+        ],
+        [
+          124.380271236,
+          40.1238083577
+        ]
+      ],
+      "platformLengthM": 544.539,
+      "platformWidthM": 105.372,
+      "arrivalTracks": [
+        {
+          "wayId": 90224204,
+          "coordinates": [
+            [
+              124.3799404987,
+              40.1235272718
+            ],
+            [
+              124.3800616,
+              40.1234551
+            ],
+            [
+              124.3813149,
+              40.122568
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "沈丹客专线",
+            "railway": "rail",
+            "ref": "3045",
+            "start_date": "2015-09-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 309066505,
+          "coordinates": [
+            [
+              124.3811171,
+              40.1224009
+            ],
+            [
+              124.3797572003,
+              40.1233714908
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "ref": "3054",
+            "source": "bing",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572233989,
+          "coordinates": [
+            [
+              124.3847632622,
+              40.1203098789
+            ],
+            [
+              124.3847555,
+              40.120316
+            ],
+            [
+              124.3800938,
+              40.1236417
+            ],
+            [
+              124.3800820852,
+              40.1236476029
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:track_ref": "1",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 572233991,
+          "coordinates": [
+            [
+              124.3799055306,
+              40.1234975533
+            ],
+            [
+              124.3799342,
+              40.1234817
+            ],
+            [
+              124.3843116,
+              40.1203663
+            ],
+            [
+              124.3845878,
+              40.1201888
+            ],
+            [
+              124.3846071929,
+              40.1201772392
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:track_ref": "IV",
+            "service": "siding",
+            "source": "yahoo imagery"
+          }
+        },
+        {
+          "wayId": 572233994,
+          "coordinates": [
+            [
+              124.3814047,
+              40.1226534
+            ],
+            [
+              124.380063,
+              40.1235935
+            ],
+            [
+              124.3800358167,
+              40.1236082804
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "沈丹客专线",
+            "railway": "rail",
+            "ref": "3045",
+            "start_date": "2015-09-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572234000,
+          "coordinates": [
+            [
+              124.3797837933,
+              40.1233940916
+            ],
+            [
+              124.3811466,
+              40.1224286
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "ref": "3054",
+            "source": "bing",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572236652,
+          "coordinates": [
+            [
+              124.3809981,
+              40.122304
+            ],
+            [
+              124.383342,
+              40.1206483
+            ],
+            [
+              124.3838704,
+              40.1203139
+            ],
+            [
+              124.3844189,
+              40.1200545
+            ],
+            [
+              124.3844478081,
+              40.1200417819
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "45",
+            "name": "沈丹线",
+            "name:en": "Shenyang-Dandong Railway",
+            "name:zh": "沈丹线",
+            "name:zh-Hans": "沈丹线",
+            "name:zh-Hant": "沈丹線",
+            "railway": "rail",
+            "railway:track_ref": "VII",
+            "ref": "0238",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572237862,
+          "coordinates": [
+            [
+              124.3813149,
+              40.122568
+            ],
+            [
+              124.3843572,
+              40.120396
+            ],
+            [
+              124.3846294,
+              40.1202217
+            ],
+            [
+              124.3846474,
+              40.1202114103
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "沈丹客专线",
+            "railway": "rail",
+            "railway:track_ref": "III",
+            "ref": "3045",
+            "source": "yahoo imagery",
+            "start_date": "2015-09-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572237863,
+          "coordinates": [
+            [
+              124.3843048028,
+              40.119920245
+            ],
+            [
+              124.3837188,
+              40.1201919
+            ],
+            [
+              124.3831622,
+              40.1204842
+            ],
+            [
+              124.3795064,
+              40.1231341
+            ],
+            [
+              124.3794928454,
+              40.1231468218
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:track_ref": "9",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 572237864,
+          "coordinates": [
+            [
+              124.3809441,
+              40.1222626
+            ],
+            [
+              124.3832695,
+              40.1205867
+            ],
+            [
+              124.383814,
+              40.1202729
+            ],
+            [
+              124.384372,
+              40.1199919
+            ],
+            [
+              124.3843842598,
+              40.1199877737
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:track_ref": "8",
+            "service": "siding"
+          }
+        },
+        {
+          "wayId": 572237873,
+          "coordinates": [
+            [
+              124.3845079328,
+              40.1200928804
+            ],
+            [
+              124.3841815,
+              40.1202771
+            ],
+            [
+              124.3834426,
+              40.1207395
+            ],
+            [
+              124.3811171,
+              40.1224009
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "railway:track_ref": "VI",
+            "ref": "3054",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572237874,
+          "coordinates": [
+            [
+              124.3811466,
+              40.1224286
+            ],
+            [
+              124.383464,
+              40.1207652
+            ],
+            [
+              124.3842244,
+              40.1203016
+            ],
+            [
+              124.3845262,
+              40.1201334
+            ],
+            [
+              124.3845450906,
+              40.1201244599
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "alt_name:zh-Hant": "丹大城際鐵路",
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "丹大线",
+            "name:zh": "丹大线",
+            "name:zh-Hans": "丹大线",
+            "name:zh-Hant": "丹大線",
+            "railway": "rail",
+            "railway:ctcs": "2",
+            "railway:track_ref": "5",
+            "ref": "3054",
+            "start_date": "2015-12-17",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 572237875,
+          "coordinates": [
+            [
+              124.3847268136,
+              40.1202789021
+            ],
+            [
+              124.3847099,
+              40.1202904
+            ],
+            [
+              124.3814047,
+              40.1226534
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "highspeed": "yes",
+            "maxspeed": "45",
+            "name": "沈丹客专线",
+            "railway": "rail",
+            "railway:track_ref": "II",
+            "ref": "3045",
+            "start_date": "2015-09-01",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1572393902,
+          "coordinates": [
+            [
+              124.3796347141,
+              40.1232673927
+            ],
+            [
+              124.3796486,
+              40.1232572
+            ],
+            [
+              124.3809981,
+              40.122304
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "electrified": "contact_line",
+            "frequency": "50",
+            "gauge": "1435",
+            "maxspeed": "45",
+            "name": "沈丹线",
+            "name:en": "Shenyang-Dandong Railway",
+            "name:zh": "沈丹线",
+            "name:zh-Hans": "沈丹线",
+            "name:zh-Hant": "沈丹線",
+            "railway": "rail",
+            "railway:track_ref": "VII",
+            "ref": "0238",
+            "usage": "main",
+            "voltage": "25000"
+          }
+        },
+        {
+          "wayId": 1572393903,
+          "coordinates": [
+            [
+              124.3795957437,
+              40.1232342727
+            ],
+            [
+              124.3809441,
+              40.1222626
+            ]
+          ],
+          "basis": "Accepted direct passenger-platform-facing arrival/departure track, parallel alignment and longitudinal overlap within platform extent.",
+          "tags": {
+            "gauge": "1435",
+            "railway": "rail",
+            "railway:track_ref": "8",
+            "service": "siding"
+          }
+        }
+      ],
+      "arrivalTrackSelection": {
+        "name": "丹东",
+        "available": true,
+        "center": [
+          124.3822271826,
+          40.1218125976
+        ],
+        "platformCorners": [
+          [
+            124.3794426262,
+            40.1231041417
+          ],
+          [
+            124.3841831292,
+            40.1198168375
+          ],
+          [
+            124.385011739,
+            40.1205210535
+          ],
+          [
+            124.380271236,
+            40.1238083577
+          ]
+        ],
+        "axis_unit_east_north": [
+          -0.7420769214672193,
+          0.6703147340061493
+        ],
+        "cross_unit_east_north": [
+          -0.6703147340061493,
+          -0.7420769214672193
+        ],
+        "axis_bearing_degrees": 132.091361,
+        "axis_source": "Longest original platformCorners edge; corner order is not assumed to start with the longitudinal edge.",
+        "platform_longitudinal_extent_m": [
+          -272.2694,
+          272.2694
+        ],
+        "platform_lateral_extent_m": [
+          -52.6859,
+          52.6859
+        ],
+        "lateral_extent_m": [
+          -28.8152,
+          56.0314
+        ],
+        "rail_ids": [
+          90224204,
+          309066505,
+          572233989,
+          572233991,
+          572233994,
+          572234000,
+          572236652,
+          572237862,
+          572237863,
+          572237864,
+          572237873,
+          572237874,
+          572237875,
+          1572393902,
+          1572393903
+        ],
+        "selection_basis": "Direct passenger-platform-facing arrival/departure tracks clipped to fixed original platformCorners longitudinal interval; non-platform through mains and yard leads excluded.",
+        "reason_if_unavailable": null,
+        "evidence": {
+          "station_node_id": 582810252,
+          "accepted_platform_count": 5,
+          "national_rail_candidate_count": 110,
+          "valid_loop_count": 15,
+          "selected_way_count": 15,
+          "rejected_clipped_candidates": [
+            {
+              "way_id": 572237865,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "railway:track_ref": "10",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 572243370,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 572243373,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "maxspeed": "40",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 572243376,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 572243377,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184435,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184436,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184437,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184438,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184439,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184442,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184443,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184445,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184446,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            },
+            {
+              "way_id": 636184447,
+              "reason": "Excluded yard/spur/crossover track outside passenger arrival/departure scope.",
+              "tags": {
+                "gauge": "1435",
+                "railway": "rail",
+                "service": "yard"
+              }
+            }
+          ]
+        }
+      },
+      "estimated": false,
+      "quality": "mapped_area_envelope",
+      "centerMethod": "Center of the oriented envelope of all 5 accepted closed national-rail platform polygons; mapped extents and vertices preserved without default replacement. No GNSS used.",
+      "osmPlatforms": [
+        "way/572231161",
+        "way/572231164",
+        "way/572231166",
+        "way/572231168",
+        "way/572231170"
+      ],
+      "railWayIds": [
+        90224204,
+        309066505,
+        572233989,
+        572233991,
+        572233994,
+        572234000,
+        572236652,
+        572237862,
+        572237863,
+        572237864,
+        572237873,
+        572237874,
+        572237875,
+        1572393902,
+        1572393903
+      ],
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=124.369760,40.110886,124.393760,40.134886",
+        "https://www.openstreetmap.org/node/582810252",
+        "https://www.openstreetmap.org/way/572231161",
+        "https://www.openstreetmap.org/way/572231164",
+        "https://www.openstreetmap.org/way/572231166",
+        "https://www.openstreetmap.org/way/572231168",
+        "https://www.openstreetmap.org/way/572231170",
+        "https://www.openstreetmap.org/way/90224204",
+        "https://www.openstreetmap.org/way/309066505",
+        "https://www.openstreetmap.org/way/572233989",
+        "https://www.openstreetmap.org/way/572233991",
+        "https://www.openstreetmap.org/way/572233994",
+        "https://www.openstreetmap.org/way/572234000",
+        "https://www.openstreetmap.org/way/572236652",
+        "https://www.openstreetmap.org/way/572237862",
+        "https://www.openstreetmap.org/way/572237863",
+        "https://www.openstreetmap.org/way/572237864",
+        "https://www.openstreetmap.org/way/572237873",
+        "https://www.openstreetmap.org/way/572237874",
+        "https://www.openstreetmap.org/way/572237875",
+        "https://www.openstreetmap.org/way/1572393902",
+        "https://www.openstreetmap.org/way/1572393903"
+      ],
+      "notes": [
+        "2026-12-06 complete public OSM station box audit (china-261127): bus, subway/light-rail, railway=construction, and unrelated corridors excluded.",
+        "Retained all 5 closed national-rail platform polygons (platforms 1, 2/3, 4/5, 6/7, 8/9; plaza bus platform way/1083110056 excluded) and all 9 platform-facing passenger tracks (across 15 OSM ways, including platform-facing 沈丹客专线, 丹大线, and 沈丹线 tracks); western freight/storage yard tracks (way/572237865 and beyond) excluded.",
+        "Lateral clearance only: display corners extend to at least 20m beyond clipped outer arrival/departure tracks while keeping platform longitudinal ends unchanged; no four-side uniform padding and no GNSS coordinates read or used."
+      ],
+      "checkedOn": "2026-12-06"
     }
   },
   "pointStations": {
@@ -64488,6 +67925,70 @@
       "reviewedRailWayIds": [
         1210176510,
         1210176512
+      ]
+    },
+    "广宁寺": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no national-rail platform area, centerline, or platform multipolygon relation, and no mapped arrival/departure siding or loop. Only a single 丹大线 through main line (way/631161784) passes the station node (distant 金城线 and railway=construction bridge excluded); the station node and single through main do not establish platform geometry. Retain point marker under the confirmed rule.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=121.830678,39.165957,121.854678,39.189957",
+        "https://www.openstreetmap.org/node/1659133903",
+        "https://www.openstreetmap.org/way/631161784"
+      ],
+      "reviewedRailWayIds": [
+        631161784
+      ]
+    },
+    "杏树屯": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no national-rail platform area, centerline, or platform multipolygon relation, and no mapped arrival/departure siding or loop. Only one 丹大线 through main (way/1109169824) and one parallel 金城线 through main (way/153213873/153213808/153213892) are mapped; through mains alone do not establish platform geometry. Retain point marker under the confirmed rule.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.138353,39.251230,122.162353,39.275230",
+        "https://www.openstreetmap.org/node/1659252288",
+        "https://www.openstreetmap.org/way/1109169824",
+        "https://www.openstreetmap.org/way/153213873",
+        "https://www.openstreetmap.org/way/153213808",
+        "https://www.openstreetmap.org/way/153213892"
+      ],
+      "reviewedRailWayIds": [
+        1109169824,
+        153213873,
+        153213808,
+        153213892
+      ]
+    },
+    "皮口": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no national-rail platform area, centerline, or platform multipolygon relation, and no mapped arrival/departure siding or loop. Only a single 丹大线 through main line (way/1077442736/1077442735/1077442734) is mapped; a single through main does not establish platform geometry. Retain point marker under the confirmed rule.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=122.322589,39.417803,122.346589,39.441803",
+        "https://www.openstreetmap.org/node/8934540859",
+        "https://www.openstreetmap.org/way/1077442736",
+        "https://www.openstreetmap.org/way/1077442735",
+        "https://www.openstreetmap.org/way/1077442734"
+      ],
+      "reviewedRailWayIds": [
+        1077442736,
+        1077442735,
+        1077442734
+      ]
+    },
+    "青堆": {
+      "reason": "Complete public OSM station box reviewed (china-261127): no national-rail platform area, centerline, or platform multipolygon relation, and no mapped arrival/departure siding or loop. Only two 丹大线 through main lines (way/988778702, way/744470079) are mapped; the station node and through pair do not establish platform geometry. Retain point marker under the confirmed rule.",
+      "quality": "retained_original_circle",
+      "checkedOn": "2026-12-06",
+      "sourceUrls": [
+        "https://api.openstreetmap.org/api/0.6/map?bbox=123.209787,39.830022,123.233787,39.854022",
+        "https://www.openstreetmap.org/node/9166853510",
+        "https://www.openstreetmap.org/way/988778702",
+        "https://www.openstreetmap.org/way/744470079"
+      ],
+      "reviewedRailWayIds": [
+        988778702,
+        744470079
       ]
     }
   },
